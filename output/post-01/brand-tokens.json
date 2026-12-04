@@ -147,7 +147,7 @@
       60,
       96
     ],
-    "safe-area": 60
+    "safe-area": "vedi 'linkedin.safe-zone' (60 px era provvisorio)"
   },
   "icone": {
     "stile": "Linea/riempimento semplice, angoli arrotondati, tratto 3-4 px, mono-colore con accenti (lente e documento del logo); check in cerchio verde per stati OK",
@@ -161,21 +161,56 @@
     "nota": "/assets/cliente/Swifty-nero.png non presente: usato il logo del sito"
   },
   "linkedin": {
-    "safe-area": 60,
+    "solo-piattaforma": "LinkedIn Ads (Meta escluso)",
     "formati": {
-      "4x5": [
-        1080,
-        1350
-      ],
-      "1x1": [
-        1080,
-        1080
-      ],
-      "carosello": [
-        1080,
-        1350
-      ]
+      "immagine-singola": {
+        "px": [
+          1200,
+          1200
+        ],
+        "alt": [
+          1200,
+          628
+        ],
+        "safe-zone": {
+          "top": 120,
+          "right": 120,
+          "bottom": 120,
+          "left": 120
+        }
+      },
+      "carosello-immagini": {
+        "px": [
+          1080,
+          1080
+        ],
+        "safe-zone": {
+          "top": 100,
+          "right": 100,
+          "bottom": 120,
+          "left": 100
+        }
+      },
+      "carosello-documenti-pdf": {
+        "px": [
+          1080,
+          1350
+        ],
+        "safe-zone": {
+          "top": 90,
+          "right": 90,
+          "bottom": 130,
+          "left": 90
+        },
+        "export": "PDF multipagina, max 100 MB (consigliato < 15 MB)"
+      }
     },
+    "regole": [
+      "RGB, 72-150 DPI, PNG/JPG (q 85-90)",
+      "Niente bleed: export al formato esatto; i margini sono guide interne",
+      "Testi, loghi e CTA grafiche mai fuori safe zone; lo sfondo arriva ai bordi",
+      "Nei carosellli non mettere testo a cavallo tra due schede"
+    ],
     "limite-testo": "max 20% area, headline 8-10 parole"
   }
 }

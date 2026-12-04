@@ -6,7 +6,7 @@ body{font-family:var(--f-body);color:var(--navy);-webkit-font-smoothing:antialia
   radial-gradient(900px 600px at 105% -8%,rgba(71,120,229,.20),transparent 60%),
   radial-gradient(700px 500px at -10% 105%,rgba(88,70,140,.10),transparent 60%),
   linear-gradient(180deg,#f8f9ff 0%,var(--bg-2) 100%)}
-.c-4x5{width:1080px;height:1350px}.c-1x1{width:1080px;height:1080px}
+.c-4x5{width:1080px;height:1350px}.c-doc{width:1080px;height:1350px}.c-li{width:1200px;height:1200px}
 .abs{position:absolute}
 /* tipografia */
 .h1{font-family:var(--f-title);font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.12}

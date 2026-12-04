@@ -14,6 +14,18 @@ DATA = dict(
            ("Film estensibile 500 mm","FL-0500","36"),("Nastro adesivo 50 mm","NA-5050","72")],
 )
 
+# ---- SAFE ZONE LinkedIn (linee guida agenzia) ----
+# single 1200x1200: 120 su tutti i lati | carosello documento/PDF 1080x1350: 90 lati+sopra, 130 sotto
+SAFE = {"li-single": dict(w=1200, h=1200, top=120, right=120, bottom=120, left=120),
+        "li-doc":    dict(w=1080, h=1350, top=90,  right=90,  bottom=130, left=90)}
+def fit(body, preset, design_box, design_w=1080, design_h=1350):
+    """Inserisce il layout disegnato su design_box=(x0,y0,x1,y1) dentro la safe zone del preset (scala uniforme, centrato)."""
+    z = SAFE[preset]; x0,y0,x1,y1 = design_box
+    bw, bh = z["w"]-z["left"]-z["right"], z["h"]-z["top"]-z["bottom"]
+    sc = min(bw/(x1-x0), bh/(y1-y0))
+    tx = z["left"] + (bw-(x1-x0)*sc)/2 - x0*sc; ty = z["top"] + (bh-(y1-y0)*sc)/2 - y0*sc
+    return f'<div style="position:absolute;left:0;top:0;width:{design_w}px;height:{design_h}px;transform-origin:0 0;transform:translate({tx:.2f}px,{ty:.2f}px) scale({sc:.4f})">{body}</div>'
+
 def page(cls, body, extra_css=""):
     return f'''<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
 <style>{extra_css}</style></head><body><div class="canvas {cls}">{body}</div></body></html>'''
@@ -83,9 +95,9 @@ def a_4x5():
 SHORT = [("Pallet EPAL","PL-8012","24"),("Cartone onda","CT-2210","120"),("Film estensibile","FL-0500","36"),("Nastro adesivo","NA-5050","72")]
 def a_1x1():
     body = f'''
-<div class="h1 abs" style="left:60px;top:56px;width:960px;font-size:60px">DDT inseriti a mano?<br><em>Retica li legge per te.</em></div>
+<div class="h1 abs" style="left:60px;top:62px;width:960px;font-size:60px">DDT inseriti a mano?<br><em>Retica li legge per te.</em></div>
 <div class="tag coral abs" style="left:60px;top:250px">Oggi: tutto a mano</div>
-<div class="ddt-wrap" style="left:60px;top:320px;width:450px;transform:rotate(-1.6deg);--rh:70px;--fs:25px">
+<div class="ddt-wrap" style="left:74px;top:320px;width:450px;transform:rotate(-1.6deg);--rh:70px;--fs:25px">
   <div class="ddt-back" style="transform:translate(12px,12px) rotate(2deg)"></div>{ddt(2, rows=SHORT, copying=1, cursor_row=1, w=450, foot=False)}
 </div>
 <div class="tag blue abs" style="left:570px;top:250px">Con Retica: in automatico</div>
@@ -94,11 +106,11 @@ def a_1x1():
 <img class="logo abs" style="left:60px;top:959px" src="assets/logo-retica-colore.png" alt="Retica">
 {cta("Richiedi una demo","right:60px;top:936px")}
 '''
-    return page("c-1x1", body)
+    return page("c-li", fit(body, "li-single", (60,60,1020,1020), 1080, 1080))
 
 # ============ OPZIONE B — carosello ============
 def top(n):
-    return f'<img class="logo abs" style="left:60px;top:60px" src="assets/logo-retica-colore.png" alt="Retica"><div class="tag light abs" style="right:60px;top:56px">{n} / 4</div>'
+    return f'<img class="logo abs" style="left:60px;top:60px" src="assets/logo-retica-colore.png" alt="Retica"><div class="tag light abs" style="right:60px;top:60px">{n} / 4</div>'
 def bottom(n, swipe=True):
     dots = '<div class="dots abs" style="left:60px;top:1252px">' + "".join(f'<i class="{"on" if i==n else ""}"></i>' for i in range(1,5)) + '</div>'
     sw = f'<div class="tag navy abs" style="right:60px;top:1226px;height:64px;font-size:24px;padding:0 28px">Scorri {ARROW.replace("30","24").replace("#fff","#fff")}</div>' if swipe else ''
@@ -110,10 +122,10 @@ def card(n):
         body = top(1) + H('DDT inseriti','<em class="coral-ink" style="color:#B8412A">a mano?</em>') + f'''
 <div class="micro abs" style="left:60px;top:346px;width:960px">Ogni riga, ogni codice, ogni quantità: ricopiati uno a uno.</div>
 <div class="tag coral abs" style="left:60px;top:424px">Trascrizione a mano</div>
-<div class="ddt-wrap" style="left:60px;top:496px;width:860px;transform:rotate(-1.2deg);--rh:54px">
+<div class="ddt-wrap" style="left:78px;top:496px;width:860px;transform:rotate(-1.2deg);--rh:54px">
  <div class="ddt-back" style="transform:translate(16px,16px) rotate(2deg)"></div>
  <div class="ddt-back" style="transform:translate(-8px,26px) rotate(-1.4deg);opacity:.6"></div>{ddt(3, copying=1, cursor_row=1, w=860, foot=False)}</div>
-<div class="abs" style="left:60px;top:960px;width:960px;height:262px;overflow:hidden">
+<div class="abs clip" style="left:60px;top:960px;width:960px;height:262px;overflow:hidden">
  {erp(3, w=960, filled=False, title="Gestionale · Carico merce", status=False, extra="position:absolute;left:0;top:0;--rh:54px")}
  <div class="abs" style="left:0;right:0;bottom:0;height:140px;background:linear-gradient(180deg,rgba(232,237,252,0),#e9edfc)"></div></div>''' + bottom(1)
     if n == 2:
@@ -145,10 +157,10 @@ def card(n):
 <div class="micro abs" style="left:60px;top:1030px;width:960px">Pensato per il gestionale che usi già.</div>
 <div class="dots abs" style="left:60px;top:1136px">''' + "".join(f'<i class="{"on" if i==4 else ""}"></i>' for i in range(1,5)) + f'''</div>
 {cta("Richiedi una demo sui tuoi DDT","left:60px;top:1206px")}'''
-    return page("c-4x5", body)
+    return page("c-doc", fit(body, "li-doc", (60,60,1020,1290)))
 
 if __name__ == "__main__":
-    out = {"A-4x5": a_4x5(), "A-1x1": a_1x1()}
+    out = {"A-1x1": a_1x1()}
     for i in range(1, 5): out[f"B-card-0{i}"] = card(i)
     for k, v in out.items():
         open(os.path.join(D, k + ".html"), "w", encoding="utf8").write(v)

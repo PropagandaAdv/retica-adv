@@ -23,7 +23,7 @@ def car(w):
     iw=int(w*0.88); 
     return f'<div class="carousel" style="height:{int(iw*1.25)}px"><img src="../grafiche/B-card-01.png" style="width:{iw}px;height:{int(iw*1.25)}px"><img src="../grafiche/B-card-02.png" style="width:{iw}px;height:{int(iw*1.25)}px"></div>'
 out={}
-for key,media,bar in [("A-4x5",IMG("A-4x5"),True),("A-1x1",IMG("A-1x1"),True),("B-carosello",None,True)]:
+for key,media,bar in [("A-1x1",IMG("A-1x1"),True),("B-carosello",None,True)]:
     for dev,cls,mob,w in [("desktop","w-d",False,555),("mobile","w-m",True,375)]:
         m = media if media else car(w)
         out[f"mock-{key}-{dev}"]=html(wrap(post(cls,m,bar),mob))
