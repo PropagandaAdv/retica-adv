@@ -1,0 +1,26 @@
+@import url('tokens.css');
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:max-content;height:max-content;background:#f3f2ef;font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;color:rgba(0,0,0,.9)}
+.stage{padding:36px 40px;background:#f3f2ef;display:inline-block}
+.stage.mobile{padding:34px 40px;background:#e6e4df}
+.device{width:395px;border:10px solid #1f1f1f;border-radius:46px;background:#f3f2ef;padding:0;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.device .notch{height:30px;background:#fff;display:flex;justify-content:center;align-items:center}.device .notch i{width:110px;height:8px;border-radius:6px;background:#1f1f1f}
+.post{background:#fff;border:1px solid rgba(0,0,0,.12);border-radius:8px;overflow:hidden}
+.device .post{border:0;border-radius:0}
+.w-d{width:555px}.w-m{width:375px}
+.ph{display:flex;gap:10px;padding:12px 16px 8px;align-items:flex-start}
+.av{width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid #e3e6f2;display:flex;align-items:center;justify-content:center;flex:none}
+.av img{width:34px;height:34px;object-fit:contain}
+.ph .t{flex:1;line-height:1.25}.ph b{font-size:14px;font-weight:600;display:block}
+.ph small{display:block;font-size:12px;color:rgba(0,0,0,.6)}
+.ph .x{font-size:20px;color:rgba(0,0,0,.6);letter-spacing:2px}
+.desc{padding:0 16px 10px;font-size:14px;line-height:1.43}
+.desc .more{color:rgba(0,0,0,.6)}
+.img{display:block;width:100%}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:#eef3f8;border-top:1px solid rgba(0,0,0,.08)}
+.bar .d{font-size:12px;color:rgba(0,0,0,.6)}.bar .d b{display:block;font-size:14px;color:rgba(0,0,0,.9);font-weight:600}
+.btn{border:1.5px solid #0a66c2;color:#0a66c2;background:#fff;border-radius:999px;font-weight:600;font-size:14px;padding:6px 16px}
+.react{display:flex;justify-content:space-around;padding:6px 8px;font-size:13px;color:rgba(0,0,0,.6);font-weight:600;border-top:1px solid rgba(0,0,0,.08)}
+.carousel{display:flex;gap:6px;overflow:hidden;width:100%;background:#fff}
+.carousel img{flex:none}
+.note{font-size:11px;color:#6b6b6b;margin-top:10px;text-align:center}

@@ -1,0 +1,181 @@
+{
+  "_meta": {
+    "brand": "Retica (Swifty Srl)",
+    "fonte": "https://retica.ai/ — CSS tema (style_dynamic.css), HTML home, logo PNG, screenshot prodotto",
+    "estratto": "2026-12-04",
+    "nota": "Etichette: VERIFICATO = letto dal sito; DERIVATO = ricavato da un valore del sito per rispettare WCAG AA; DA CONFERMARE = scelta di agenzia da validare col cliente"
+  },
+  "colori": {
+    "brand-blue": {
+      "hex": "#4778E5",
+      "uso": "Blu del logo / accenti grafici, mai testo piccolo",
+      "stato": "VERIFICATO (campionato dal logo PNG)"
+    },
+    "brand-blue-ink": {
+      "hex": "#2F5FD0",
+      "uso": "CTA, testo blu, link (bianco su questo = 5.7:1)",
+      "stato": "DERIVATO da #4778E5 per contrasto AA"
+    },
+    "navy": {
+      "hex": "#222438",
+      "uso": "Titoli, testo, barre scure (footer sito)",
+      "stato": "VERIFICATO (.mkdf-footer-top-holder)"
+    },
+    "navy-deep": {
+      "hex": "#001931",
+      "uso": "Sfondi scuri alternativi",
+      "stato": "VERIFICATO (HTML home)"
+    },
+    "purple": {
+      "hex": "#58468c",
+      "uso": "Fasce intestazione tabella documento (come screenshot prodotto), hover bottoni",
+      "stato": "VERIFICATO (hover CF7, icone)"
+    },
+    "coral": {
+      "hex": "#ff8a73",
+      "uso": "Problema / tensione / manuale (testo scuro sopra)",
+      "stato": "VERIFICATO (hover close menu)"
+    },
+    "blue-dark": {
+      "hex": "#0c4da2",
+      "uso": "Blu profondo secondario",
+      "stato": "VERIFICATO (HTML home)"
+    },
+    "periwinkle-50": {
+      "hex": "#f5f6ff",
+      "uso": "Sfondo chiaro principale (campi form sito)",
+      "stato": "VERIFICATO (CF7 background)"
+    },
+    "periwinkle-100": {
+      "hex": "#e7ecfc",
+      "uso": "Sfondo secondario / bordi",
+      "stato": "VERIFICATO (HTML home)"
+    },
+    "grey-text": {
+      "hex": "#716c80",
+      "uso": "Testo secondario (5.0:1 su bianco)",
+      "stato": "VERIFICATO (HTML home)"
+    },
+    "text": {
+      "hex": "#111111",
+      "uso": "Testo corpo sito",
+      "stato": "VERIFICATO"
+    },
+    "success": {
+      "hex": "#00b163",
+      "uso": "Check / stato 'Riconosciuto' (solo icone)",
+      "stato": "VERIFICATO (HTML home)"
+    },
+    "success-ink": {
+      "hex": "#007a45",
+      "uso": "Testo verde (5.4:1 su bianco)",
+      "stato": "DERIVATO da #00b163 per contrasto AA"
+    },
+    "highlight": {
+      "lilla": "#cfcdf0",
+      "viola": "#dccbf0",
+      "rosa": "#ebc9cb",
+      "azzurro": "#c9d6f0",
+      "ciano": "#cdeaee",
+      "uso": "Evidenziatori campi estratti, come nell'immagine 'Ordine di acquisto' del sito",
+      "stato": "VERIFICATO (campionati da screenshot sito)"
+    },
+    "coral-ink": {
+      "hex": "#B8412A",
+      "uso": "Testo grande corallo su fondo chiaro (4.9:1 su sfondo grafica)",
+      "stato": "DERIVATO da #ff8a73 per contrasto AA"
+    }
+  },
+  "font": {
+    "titoli": {
+      "family": "Poppins",
+      "weights": [
+        500,
+        600,
+        700
+      ],
+      "stato": "VERIFICATO caricato dal sito (Google Fonts: Poppins 300-700 + Nunito 300-700)"
+    },
+    "corpo": {
+      "family": "Nunito",
+      "weights": [
+        400,
+        600,
+        700,
+        800
+      ],
+      "stato": "VERIFICATO (font-family Nunito nel CSS dinamico)"
+    },
+    "interfaccia-prodotto": {
+      "family": "Comfortaa",
+      "weights": [
+        500,
+        700
+      ],
+      "uso": "Solo per documenti e pannelli stilizzati: richiama l'interfaccia di Retica",
+      "stato": "VERIFICATO visivamente dagli screenshot prodotto (identificazione del font = stima)"
+    },
+    "scala-px-1080": {
+      "headline": 66,
+      "sottotitolo": 30,
+      "microcopy": 26,
+      "etichetta": 22,
+      "minimo-assoluto": 20
+    }
+  },
+  "raggi": {
+    "card": 28,
+    "pannello": 24,
+    "chip": 999,
+    "cta": 999,
+    "campo": 10,
+    "doc": 14
+  },
+  "ombre": {
+    "doc": "0 18px 40px rgba(34,36,56,.16), 0 2px 6px rgba(34,36,56,.08)",
+    "pannello": "0 22px 50px rgba(71,120,229,.22), 0 2px 8px rgba(34,36,56,.08)",
+    "chip": "0 6px 14px rgba(34,36,56,.14)"
+  },
+  "spaziature": {
+    "base": 8,
+    "scala": [
+      8,
+      16,
+      24,
+      32,
+      48,
+      60,
+      96
+    ],
+    "safe-area": 60
+  },
+  "icone": {
+    "stile": "Linea/riempimento semplice, angoli arrotondati, tratto 3-4 px, mono-colore con accenti (lente e documento del logo); check in cerchio verde per stati OK",
+    "stato": "STIMA dal logo e dall'interfaccia prodotto"
+  },
+  "mood": "Software B2B pulito e rassicurante: fondi chiarissimi periwinkle, blu vivo, navy profondo, un solo accento caldo (corallo) per il 'problema'. Card bianche con ombra morbida, angoli molto arrotondati, tipografia tonda.",
+  "logo": {
+    "file-colore": "sorgenti/assets/logo-retica-colore.png (280x74, da retica.ai/wp-content/uploads/2023/03/logo_retica-2.png)",
+    "file-bianco": "sorgenti/assets/logo-retica-bianco.png (400x125, per fondi scuri)",
+    "uso": "280 px di larghezza nativa = 140 px a 2x. Larghezza massima in grafica: 150 px",
+    "nota": "/assets/cliente/Swifty-nero.png non presente: usato il logo del sito"
+  },
+  "linkedin": {
+    "safe-area": 60,
+    "formati": {
+      "4x5": [
+        1080,
+        1350
+      ],
+      "1x1": [
+        1080,
+        1080
+      ],
+      "carosello": [
+        1080,
+        1350
+      ]
+    },
+    "limite-testo": "max 20% area, headline 8-10 parole"
+  }
+}

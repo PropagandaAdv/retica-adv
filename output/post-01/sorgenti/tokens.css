@@ -1,0 +1,22 @@
+/* Retica — design tokens (specchio di brand-tokens.json). Riutilizzabile per i post 2–9. */
+@font-face{font-family:'Poppins';font-weight:500;src:url('fonts/Poppins-500.ttf') format('truetype');}
+@font-face{font-family:'Poppins';font-weight:600;src:url('fonts/Poppins-600.ttf') format('truetype');}
+@font-face{font-family:'Poppins';font-weight:700;src:url('fonts/Poppins-700.ttf') format('truetype');}
+@font-face{font-family:'Nunito';font-weight:400;src:url('fonts/Nunito-400.ttf') format('truetype');}
+@font-face{font-family:'Nunito';font-weight:600;src:url('fonts/Nunito-600.ttf') format('truetype');}
+@font-face{font-family:'Nunito';font-weight:700;src:url('fonts/Nunito-700.ttf') format('truetype');}
+@font-face{font-family:'Nunito';font-weight:800;src:url('fonts/Nunito-800.ttf') format('truetype');}
+@font-face{font-family:'Comfortaa';font-weight:500;src:url('fonts/Comfortaa-500.ttf') format('truetype');}
+@font-face{font-family:'Comfortaa';font-weight:700;src:url('fonts/Comfortaa-700.ttf') format('truetype');}
+:root{
+  --blue:#4778E5; --blue-ink:#2F5FD0; --navy:#222438; --navy-deep:#001931; --purple:#58468c;
+  --coral:#ff8a73; --blue-dark:#0c4da2; --bg:#f5f6ff; --bg-2:#e7ecfc; --grey:#716c80;
+  --ok:#00b163; --ok-ink:#007a45; --white:#fff;
+  --hl-lilla:#cfcdf0; --hl-viola:#dccbf0; --hl-rosa:#ebc9cb; --hl-azzurro:#c9d6f0; --hl-ciano:#cdeaee;
+  --f-title:'Poppins',sans-serif; --f-body:'Nunito',sans-serif; --f-ui:'Comfortaa',sans-serif;
+  --r-card:28px; --r-panel:24px; --r-doc:14px; --r-field:10px;
+  --sh-doc:0 18px 40px rgba(34,36,56,.16),0 2px 6px rgba(34,36,56,.08);
+  --sh-panel:0 22px 50px rgba(71,120,229,.22),0 2px 8px rgba(34,36,56,.08);
+  --sh-chip:0 6px 14px rgba(34,36,56,.14);
+  --safe:60px;
+}
