@@ -1,5 +1,5 @@
 # Retica · Post 1 — Inserimento DDT manuale (Logistica e Trasporto)
-Versione: Problema → Soluzione. Pronto per approvazione. Nulla è stato pubblicato; Campaign Manager non toccato.
+Versione: Problema → Soluzione. Pronto per approvazione. **Aggiornato alle linee guida LinkedIn (safe zone), vedi `../LINEE-GUIDA-LINKEDIN.md`.** Nulla è stato pubblicato; Campaign Manager non toccato.
 
 ## 1. Headline (grafica)
 | # | Headline | Parole |
@@ -18,7 +18,7 @@ Microcopy grafica: "Oggi: tutto a mano" / "Con Retica: in automatico" / "Riconos
 - **Sistema riusabile (post 2–9):** `tokens.css` + `base.css` (componenti: documento cartaceo, pannello gestionale, tag, chip, badge, CTA, logo) e `build.py` con i dati in un'unica struttura `DATA`. Per un nuovo post si cambiano headline, dati documento e (se serve) il componente documento. Template card carosello con testata (logo + n/4), puntini e "Scorri" già pronti.
 
 ## 3. Opzione consigliata: **B, carosello**
-Il tema è un processo (leggi → estrai → importa) e il carosello lo racconta in 4 passaggi, con il campo evidenziato come "prova" visiva; permette anche di dire "gestionale che usi già" senza affollare. Contro: la card 1 da sola deve fare il gancio ed è meno immediata. **Alternativa:** la A 4:5 se si vuole il messaggio completo in un colpo solo (si legge anche scrollando veloce). Consiglio: pubblicare entrambe e confrontarle in test A/B con lo stesso copy (decisione del cliente). L'1:1 serve solo per placement dove il 4:5 non è disponibile.
+Il tema è un processo (leggi → estrai → importa) e il carosello lo racconta in 4 passaggi, con il campo evidenziato come "prova" visiva; permette anche di dire "gestionale che usi già" senza affollare. Contro: la card 1 da sola deve fare il gancio ed è meno immediata. **Alternativa:** la A (immagine singola 1200×1200) se si vuole il messaggio completo in un colpo solo (si legge anche scrollando veloce). Consiglio: pubblicare entrambe e confrontarle in test A/B con lo stesso copy (decisione del cliente).
 
 ## 4. Brand identity applicata (dettaglio in `brand-tokens.json`)
 Fonte: https://retica.ai/ (HTML home, `style_dynamic.css`, logo, screenshot prodotto).
@@ -29,9 +29,10 @@ Fonte: https://retica.ai/ (HTML home, `style_dynamic.css`, logo, screenshot prod
 - **Reference del cliente:** nessuna immagine in `/assets/cliente/` (la cartella non esiste). Non ho potuto riprendere indicazioni di stile da una reference "Gemini_Generated_Image…". Mi sono basato sugli screenshot prodotto del sito (schede flottanti con campi, stato "Riconosciuto", evidenziatori colorati sull'ordine di acquisto). Se la reference esiste, mandatela: si adegua solo lo strato visivo.
 
 ## 5. Controllo qualità
-- **Dimensioni** (verificate con PIL): A-4x5 1080×1350, A-1x1 1080×1080, B-card 01–04 1080×1350. Render a 2x in `grafiche/hires/` (2160 px) e riduzione a 1080 per i file finali.
-- **Ispezione visiva** di ogni PNG: nessun refuso, nessun testo tagliato; corretti in corso d'opera sovrapposizioni (CTA su pannello nel 4:5, tag su staffe nella card 2, legenda campi card 3).
-- **Safe area 60 px:** rispettata su tutti i contenuti (staffe di scansione card 2 incluse). Le ombre dei fogli possono uscire di pochi px dal contenuto, non il testo.
+- **Formati e safe zone LinkedIn** (regola per tutti i post): **A immagine singola 1200×1200**, margini 120 px su ogni lato; **B carosello formato documento 1080×1350**, margini 90 px sopra e ai lati, 130 px sotto (+ `B-carosello-documento.pdf` multipagina, 0,6 MB). Il 4:5 singolo non è nelle specifiche LinkedIn indicate: tolto dai deliverable. Il carosello immagini 1080×1080 (100/120/100/100) si ricava dallo stesso template se serve.
+- **Verifica automatica** (`sorgenti/check_safe.js`): nessun elemento esce dalla safe zone; logo e CTA restano sopra il margine inferiore, quindi non confliggono col pulsante LinkedIn né con barra/puntini del carosello.
+- **Dimensioni** (verificate con PIL): A-1x1 1200×1200, B-card 01–04 1080×1350. Render a 2x in `grafiche/hires/`, riduzione al formato esatto per i file finali.
+- **Ispezione visiva** di ogni PNG: nessun refuso, nessun testo tagliato; corretti in corso d'opera sovrapposizioni (CTA su pannello, tag su staffe nella card 2, legenda campi card 3).
 - **Contrasto WCAG AA** (calcolato): navy/sfondo 13.5, blu-ink/sfondo 5.1, corallo-ink 4.9, navy su corallo 6.6, CTA bianco/blu-ink 5.7, verde-ink 5.4, testo doc secondario 7.0, bianco su viola 7.9. Tutto ≥ 4.5.
 - **Testo in grafica:** headline 8 parole (A) / 3–4 per card (B); testo ben sotto il 20% dell'area. Il testo dei documenti è parte del visual (decorativo, dati d'esempio).
 - **Copy:** la descrizione nei mockup è il testo approvato, troncato a 147 caratteri + "…altro" (non modificato).
@@ -61,10 +62,10 @@ Fonte: https://retica.ai/ (HTML home, `style_dynamic.css`, logo, screenshot prod
 
 ## 8. File
 ```
-grafiche/        A-4x5.png  A-1x1.png  B-card-01…04.png   (+ hires/ @2x 2160 px)
-mockup-feed/     {A-4x5, A-1x1, B-carosello}-{desktop,mobile}.png  +  B-panoramica.png
-sorgenti/        tokens.css  base.css  build.py  mockup.css  mockup_build.py  render.js  render_mockup.js  downscale.py  + HTML + fonts/ assets/
+grafiche/        A-1x1.png (1200×1200)  B-card-01…04.png (1080×1350)  B-carosello-documento.pdf  (+ hires/ @2x)
+mockup-feed/     {A-1x1, B-carosello}-{desktop,mobile}.png  +  B-panoramica.png
+sorgenti/        tokens.css  base.css  build.py  mockup.css  mockup_build.py  render.js  render_mockup.js  downscale.py  check_safe.js  + HTML + fonts/ assets/
 brand-tokens.json
 ```
-Rigenerare: `cd sorgenti && python3 build.py && node render.js && python3 downscale.py && python3 mockup_build.py && node render_mockup.js`
+Rigenerare: `cd sorgenti && python3 build.py && node render.js && python3 -I downscale.py && node check_safe.js && python3 mockup_build.py && node render_mockup.js`
 (Percorso richiesto `/output/post-01`: nell'ambiente cloud è un collegamento a `/home/user/retica-adv/output/post-01`.)
