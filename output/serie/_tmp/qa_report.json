@@ -1,0 +1,301 @@
+{
+ "contrasti": {
+  "headline navy #222438 su #e7ecfc": 12.92,
+  "accento blu #2F5FD0 su #e7ecfc": 4.85,
+  "sottotitolo #2d3050 su #e7ecfc": 10.79,
+  "CTA bianco su #2F5FD0": 5.72,
+  "tag navy su corallo #ff8a73": 6.63,
+  "testo doc #222438 su bianco": 15.25
+ },
+ "righe": [
+  {
+   "stem": "retica_li_p01_ddt-manuale_problema-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 2,
+   "scale": "0.869"
+  },
+  {
+   "stem": "retica_li_p01_ddt-manuale_problema-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.799"
+  },
+  {
+   "stem": "retica_li_p01_ddt-manuale_solo-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 2,
+   "scale": "0.826"
+  },
+  {
+   "stem": "retica_li_p01_ddt-manuale_solo-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.751"
+  },
+  {
+   "stem": "retica_li_p02_bolle-doganali_problema-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 2,
+   "scale": "0.826"
+  },
+  {
+   "stem": "retica_li_p02_bolle-doganali_problema-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.751"
+  },
+  {
+   "stem": "retica_li_p02_bolle-doganali_solo-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 3,
+   "scale": "0.786"
+  },
+  {
+   "stem": "retica_li_p02_bolle-doganali_solo-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 3,
+   "scale": "0.705"
+  },
+  {
+   "stem": "retica_li_p03_ordini-trasporto_problema-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 3,
+   "scale": "0.719"
+  },
+  {
+   "stem": "retica_li_p03_ordini-trasporto_problema-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.711"
+  },
+  {
+   "stem": "retica_li_p03_ordini-trasporto_solo-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 3,
+   "scale": "0.760"
+  },
+  {
+   "stem": "retica_li_p03_ordini-trasporto_solo-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 3,
+   "scale": "0.628"
+  },
+  {
+   "stem": "retica_li_p04_fatture_problema-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 2,
+   "scale": "0.826"
+  },
+  {
+   "stem": "retica_li_p04_fatture_problema-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.799"
+  },
+  {
+   "stem": "retica_li_p04_fatture_solo-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 3,
+   "scale": "0.786"
+  },
+  {
+   "stem": "retica_li_p04_fatture_solo-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.799"
+  },
+  {
+   "stem": "retica_li_p05_ordini-clienti_problema-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 2,
+   "scale": "0.826"
+  },
+  {
+   "stem": "retica_li_p05_ordini-clienti_problema-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.751"
+  },
+  {
+   "stem": "retica_li_p05_ordini-clienti_solo-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 2,
+   "scale": "0.826"
+  },
+  {
+   "stem": "retica_li_p05_ordini-clienti_solo-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.799"
+  },
+  {
+   "stem": "retica_li_p06_ddt-ordini-fatture_problema-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 2,
+   "scale": "0.905"
+  },
+  {
+   "stem": "retica_li_p06_ddt-ordini-fatture_problema-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.806"
+  },
+  {
+   "stem": "retica_li_p06_ddt-ordini-fatture_solo-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 3,
+   "scale": "0.861"
+  },
+  {
+   "stem": "retica_li_p06_ddt-ordini-fatture_solo-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.857"
+  },
+  {
+   "stem": "retica_li_p07_ddt-ordini-fornitori_problema-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 3,
+   "scale": "0.835"
+  },
+  {
+   "stem": "retica_li_p07_ddt-ordini-fornitori_problema-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.840"
+  },
+  {
+   "stem": "retica_li_p07_ddt-ordini-fornitori_solo-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 3,
+   "scale": "0.883"
+  },
+  {
+   "stem": "retica_li_p07_ddt-ordini-fornitori_solo-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.893"
+  },
+  {
+   "stem": "retica_li_p08_ordini-listini_problema-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 2,
+   "scale": "0.929"
+  },
+  {
+   "stem": "retica_li_p08_ordini-listini_problema-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.840"
+  },
+  {
+   "stem": "retica_li_p08_ordini-listini_solo-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 2,
+   "scale": "0.929"
+  },
+  {
+   "stem": "retica_li_p08_ordini-listini_solo-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.893"
+  },
+  {
+   "stem": "retica_li_p09_listini-unita-misura_problema-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 3,
+   "scale": "0.743"
+  },
+  {
+   "stem": "retica_li_p09_listini-unita-misura_problema-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 2,
+   "scale": "0.751"
+  },
+  {
+   "stem": "retica_li_p09_listini-unita-misura_solo-soluzione_4x5",
+   "ok": true,
+   "msg": [],
+   "fs": "68",
+   "lines": 3,
+   "scale": "0.743"
+  },
+  {
+   "stem": "retica_li_p09_listini-unita-misura_solo-soluzione_1x1",
+   "ok": true,
+   "msg": [],
+   "fs": "58",
+   "lines": 3,
+   "scale": "0.657"
+  }
+ ],
+ "errori": 0
+}

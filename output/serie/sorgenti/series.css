@@ -1,0 +1,95 @@
+@import url('base.css');
+/* ===== Template parametrico serie Retica LinkedIn (estende base.css del Post 1) ===== */
+.c-4x5{width:1080px;height:1350px}.c-1x1{width:1080px;height:1080px}
+.safe{position:absolute;display:flex;flex-direction:column}
+.hd{flex:none}
+.h1{display:block}
+.h1 .s{display:block}
+.h1 .s.acc{color:var(--blue-ink)}
+.sub{font-family:var(--f-body);font-weight:700;color:#2d3050;margin-top:20px;line-height:1.3}
+.art{flex:1;min-height:0;position:relative}
+.scene{position:absolute;left:0;top:0;transform-origin:0 0}
+.ft{flex:none;display:flex;align-items:center;justify-content:space-between;height:84px}
+.ft .logo{height:38px}
+.ft .cta{position:static}
+/* griglia colonne parametrica */
+.ddt .band,.ddt .row,.erp .th,.erp .tr{grid-template-columns:var(--gt)!important}
+.ddt .row{height:var(--rh,56px);font-size:var(--fs,23px)}
+.erp .tr{height:var(--rh,56px);font-size:var(--fs,23px)}
+.ddt.sm{padding:20px 18px 14px}
+.ddt.sm .head b{font-size:21px}.ddt.sm .head small{font-size:16px}.ddt.sm .num{font-size:17px}
+.ddt.sm .band{font-size:15px;padding:9px 12px}.ddt.sm .row{font-size:20px;padding:0 12px}
+.ddt.sm .head{margin-bottom:12px}
+/* stati */
+.hl-bad{background:rgba(255,138,115,.62)}
+.ddt .row.warn,.erp .tr.warn{background:rgba(255,138,115,.30)}
+.erp .tr.warn .v svg{width:26px;height:26px}
+.erp .tr.ok2{background:rgba(71,120,229,.09)}
+.pin{position:absolute;right:-14px;top:-18px;width:56px;height:56px;border-radius:50%;background:var(--coral);display:flex;align-items:center;justify-content:center;box-shadow:var(--sh-chip);z-index:4;border:4px solid #fff}
+.pin svg{width:28px;height:28px}
+/* gruppi di scena */
+.grp{position:relative;flex:none}
+.grp>.tag{position:absolute;left:22px;top:-26px;z-index:5;height:46px;font-size:21px}
+.grp .obj{position:relative}
+.badge.sc{position:absolute;z-index:6}
+/* email */
+.ddt.mail{padding:0}
+.mail .mbar{display:flex;align-items:center;gap:12px;background:#eef0fb;padding:0 20px;height:48px;font-family:var(--f-title);font-weight:600;font-size:19px;color:#5a5670}
+.mail .mbar .d3{display:flex;gap:7px}.mail .mbar .d3 i{width:11px;height:11px;border-radius:50%;background:#c3cbea}
+.mail .mh{padding:16px 22px 8px}
+.mail .mh div{display:flex;gap:14px;align-items:baseline;font-size:20px;margin-bottom:6px}
+.mail .mh small{width:84px;color:#5a5670;font-size:17px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.mail .mh b{font-weight:700;font-size:21px}
+.mail .row{padding:0 22px}
+.mail .row span:last-child{text-align:left}
+.mail .att{margin:14px 22px 20px;display:inline-flex;align-items:center;gap:10px;background:var(--bg);border:2px solid #dde2f7;border-radius:10px;padding:8px 14px;font-family:var(--f-ui);font-weight:700;font-size:19px}
+.mail .att svg{width:24px;height:24px}
+/* mini documenti (fan) */
+.mini{position:absolute;background:#fff;border-radius:var(--r-doc);box-shadow:var(--sh-doc);padding:20px 22px;font-family:var(--f-ui);color:var(--navy);width:300px}
+.mini .t{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:24px;margin-bottom:12px}
+.mini .t small{font-size:17px;color:#5a5670;font-weight:700}
+.mini .band2{height:12px;border-radius:6px;background:var(--purple);margin-bottom:8px;width:100%}
+.mini .ln{display:flex;justify-content:space-between;align-items:center;font-size:20px;height:42px;border-bottom:2px solid #eceefa;position:relative}
+.mini .ln:last-child{border-bottom:0}
+.mini .ln.copying{background:rgba(255,138,115,.30);margin:0 -10px;padding:0 10px;border-radius:6px}
+.mini .ln.copying+.ln{}
+.mini .hlw{padding:2px 8px;border-radius:6px}
+/* connettore orizzontale (modalita' side) */
+.conn{position:relative;flex:none}
+.conn .dash{position:absolute;left:0;right:0;top:50%;height:6px;margin-top:-3px;background:repeating-linear-gradient(90deg,var(--blue) 0 14px,transparent 14px 26px)}
+.sr{position:absolute;left:-9999px}
+/* ---- scena (v = 4:5 verticale, h = 1:1 orizzontale) ---- */
+.scene{position:absolute;display:flex}
+.scene.v{flex-direction:column;align-items:stretch}
+.scene.h{flex-direction:row;align-items:center}
+.slot{position:relative;padding-top:34px}
+.scene.v .slot.a{align-self:flex-start}.scene.v .slot.b{align-self:flex-end}
+.grp-tag{position:absolute;left:18px;top:0;height:46px;font-size:21px;z-index:6}
+.scene.h .slot.b .grp-tag{left:18px}
+.conn-v{position:relative;height:84px;flex:none}
+.conn-v .dv{position:absolute;left:50%;top:-8px;bottom:-8px;width:6px;margin-left:-3px;background:repeating-linear-gradient(180deg,var(--blue) 0 14px,transparent 14px 26px)}
+.conn-v .badge{left:50%;top:50%;margin:-48px 0 0 -48px}
+.conn-h{position:relative;width:140px;height:96px;flex:none;margin-top:34px}
+.conn-h .dh{position:absolute;top:50%;left:-6px;right:-6px;height:6px;margin-top:-3px;background:repeating-linear-gradient(90deg,var(--blue) 0 14px,transparent 14px 26px)}
+.conn-h .badge{left:50%;top:50%;margin:-48px 0 0 -48px}
+.obj{position:relative}
+.pairrow{display:flex}
+.fan{position:relative}
+.ddt .row.warn,.ddt.sm .row.warn{background:rgba(255,138,115,.38)}
+.ddt.sm{padding:18px 16px 12px}
+.ddt.sm .head b{font-size:22px}
+.ddt.sm .num{font-size:18px;margin-top:0}
+.safe .ft .logo{height:38px}
+.scene .badge{box-shadow:0 12px 28px rgba(71,120,229,.4)}
+.erp .tr.warn .v{font-weight:700}
+.h1 .s{display:block}
+.scene.ms .conn-v{height:34px}
+.scene.ms .slot.b{margin-top:-6px}
+.h1 .s{text-wrap:balance}.sub{text-wrap:pretty}
+.ddt .head b,.ddt .head .num,.ddt .row span,.erp .tr span,.band span,.th span,.mini .ln span{white-space:nowrap}
+.erp .bar{height:var(--bar,68px)}
+.scene.ms .erp{--bar:56px}
+.ddt.sm .head{margin-bottom:10px}
+.art{margin:18px 0 22px}
+.obj:has(.pin) .ddt .head .r{padding-right:30px}
+.mail .mh{padding:12px 22px 6px}.mail .mh div{margin-bottom:3px}

@@ -1,0 +1,256 @@
+{
+  "_meta": {
+    "fonti": [
+      "Retica_Descrizioni_Post_LinkedIn_1.docx",
+      "Retica_Testi_Immagini_LinkedIn.docx"
+    ],
+    "nota_cliente": "Nota prima della pubblicazione: verificare la disponibilità commerciale delle funzionalità specifiche relative a bolle doganali, controllo listini e conversione delle unità di misura.",
+    "nota_interna_descrizioni": "Nota interna: verificare disponibilità commerciale delle funzionalità specifiche prima della pubblicazione. Le descrizioni sono proposte da validare con test reali.",
+    "formati": {
+      "4x5": [
+        1080,
+        1350
+      ],
+      "1x1": [
+        1080,
+        1080
+      ]
+    }
+  },
+  "posts": [
+    {
+      "numero": 1,
+      "slug": "ddt-manuale",
+      "cartella_drive": "P01_ddt-manuale",
+      "tema": "Inserimento DDT manuale",
+      "target": "Logistica e Trasporto",
+      "da_verificare": false,
+      "versioni": {
+        "problema-soluzione": {
+          "headline_immagine": "Quanto ti costa inserire i DDT a mano?",
+          "sottotitolo_immagine": "Retica automatizza l’inserimento dei DDT nel tuo gestionale.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Ogni DDT inserito a mano assorbe tempo e risorse. Retica legge i documenti, estrae i dati e li rende disponibili al gestionale, riducendo il lavoro di trascrizione.",
+          "cta_descrizione": "Scopri quanto tempo puoi recuperare: richiedi una demo.",
+          "consigliata": true
+        },
+        "solo-soluzione": {
+          "headline_immagine": "Dal DDT al gestionale. In automatico.",
+          "sottotitolo_immagine": "Retica legge ed estrae i dati, riducendo le attività di inserimento manuale.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "I dati dei DDT sono già nei documenti. Con Retica puoi acquisirli automaticamente e integrarli nel gestionale che utilizzi, senza dover sostituire i tuoi sistemi.",
+          "cta_descrizione": "Richiedi una demo sui tuoi DDT.",
+          "consigliata": false
+        }
+      }
+    },
+    {
+      "numero": 2,
+      "slug": "bolle-doganali",
+      "cartella_drive": "P02_bolle-doganali",
+      "tema": "Gestione bolle doganali",
+      "target": "Logistica e Trasporto",
+      "da_verificare": true,
+      "versioni": {
+        "problema-soluzione": {
+          "headline_immagine": "Un errore in dogana può fermare la merce.",
+          "sottotitolo_immagine": "Automatizza l’estrazione e il controllo dei dati delle bolle doganali con Retica.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Ritardi e correzioni documentali possono aumentare i costi delle spedizioni. Retica automatizza l’estrazione e la verifica dei dati delle bolle doganali, riducendo il rischio di errori di trascrizione.",
+          "cta_descrizione": "Richiedi una demo per i tuoi documenti doganali.",
+          "consigliata": true
+        },
+        "solo-soluzione": {
+          "headline_immagine": "Bolle doganali elaborate più velocemente. Dati sotto controllo.",
+          "sottotitolo_immagine": "Retica automatizza la lettura e la verifica delle informazioni.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Dedica meno tempo alla trascrizione dei documenti doganali. Retica acquisisce e verifica le informazioni, rendendole disponibili ai sistemi aziendali.",
+          "cta_descrizione": "Scopri il flusso di automazione: richiedi una demo.",
+          "consigliata": false
+        }
+      }
+    },
+    {
+      "numero": 3,
+      "slug": "ordini-trasporto",
+      "cartella_drive": "P03_ordini-trasporto",
+      "tema": "Inserimento ordini di trasporto",
+      "target": "Logistica e Trasporto",
+      "da_verificare": false,
+      "versioni": {
+        "problema-soluzione": {
+          "headline_immagine": "Gli ordini arrivano. Perché devi ancora ricopiarli?",
+          "sottotitolo_immagine": "Retica automatizza l’inserimento degli ordini di trasporto nel gestionale.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Quando aumentano gli ordini di trasporto, aumenta anche il tempo dedicato al loro inserimento manuale. Retica automatizza l’acquisizione dei dati da email e documenti PDF per il tuo gestionale.",
+          "cta_descrizione": "Richiedi una demo sui tuoi ordini di trasporto.",
+          "consigliata": false
+        },
+        "solo-soluzione": {
+          "headline_immagine": "Dall’email al gestionale. Ordini di trasporto in automatico.",
+          "sottotitolo_immagine": "Retica acquisisce i dati e automatizza l’inserimento degli ordini.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Ricevi un ordine via email. Retica legge il documento, estrae le informazioni e le rende disponibili al gestionale. Il tuo team può concentrarsi sull’organizzazione dei trasporti.",
+          "cta_descrizione": "Scopri il processo in una demo.",
+          "consigliata": true
+        }
+      }
+    },
+    {
+      "numero": 4,
+      "slug": "fatture",
+      "cartella_drive": "P04_fatture",
+      "tema": "Inserimento e gestione fatture",
+      "target": "Logistica e Trasporto",
+      "da_verificare": false,
+      "versioni": {
+        "problema-soluzione": {
+          "headline_immagine": "Fatture digitali. Lavoro ancora manuale?",
+          "sottotitolo_immagine": "Retica automatizza l’acquisizione e il controllo dei dati delle fatture.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Un documento digitale non è necessariamente un processo automatizzato. Se devi ancora trascrivere e verificare i dati delle fatture, Retica può automatizzare queste attività.",
+          "cta_descrizione": "Richiedi una demo per il tuo ufficio amministrativo.",
+          "consigliata": true
+        },
+        "solo-soluzione": {
+          "headline_immagine": "Meno inserimento manuale. Più controllo sulle fatture.",
+          "sottotitolo_immagine": "Retica automatizza l’acquisizione dei dati per il tuo gestionale.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Retica acquisisce i dati delle fatture e li rende disponibili al gestionale. Il tuo ufficio amministrativo può dedicare più tempo alle verifiche che richiedono attenzione.",
+          "cta_descrizione": "Scopri come automatizzare l’acquisizione delle fatture: richiedi una demo.",
+          "consigliata": false
+        }
+      }
+    },
+    {
+      "numero": 5,
+      "slug": "ordini-clienti",
+      "cartella_drive": "P05_ordini-clienti",
+      "tema": "Inserimento ordini clienti",
+      "target": "Aziende Food",
+      "da_verificare": false,
+      "versioni": {
+        "problema-soluzione": {
+          "headline_immagine": "Nel food, gli ordini non possono aspettare.",
+          "sottotitolo_immagine": "Retica automatizza l’inserimento degli ordini clienti nel gestionale, riducendo ritardi ed errori.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Un ordine inserito in ritardo può rallentare la preparazione delle consegne. Retica automatizza l’acquisizione degli ordini clienti ricevuti via email e PDF, rendendo i dati disponibili al gestionale.",
+          "cta_descrizione": "Richiedi una demo per la tua azienda alimentare.",
+          "consigliata": true
+        },
+        "solo-soluzione": {
+          "headline_immagine": "Più ordini gestiti. Meno lavoro manuale.",
+          "sottotitolo_immagine": "Retica automatizza l’inserimento degli ordini clienti delle aziende food.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Fai crescere i volumi di vendita senza aumentare proporzionalmente il lavoro di inserimento degli ordini. Retica automatizza l’acquisizione dei dati e supporta il tuo team commerciale.",
+          "cta_descrizione": "Scopri Retica sui tuoi ordini clienti: richiedi una demo.",
+          "consigliata": false
+        }
+      }
+    },
+    {
+      "numero": 6,
+      "slug": "ddt-ordini-fatture",
+      "cartella_drive": "P06_ddt-ordini-fatture",
+      "tema": "Inserimento DDT, ordini e fatture",
+      "target": "Tutte le Aziende",
+      "da_verificare": false,
+      "versioni": {
+        "problema-soluzione": {
+          "headline_immagine": "Perché pagare per ricopiare dati che hai già?",
+          "sottotitolo_immagine": "Retica automatizza l’inserimento di DDT, ordini e fatture nel tuo gestionale.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Ogni giorno la tua azienda dedica risorse a trasferire informazioni dai documenti al gestionale. Retica utilizza l’intelligenza artificiale per automatizzare questo processo, riducendo il costo delle attività ripetitive.",
+          "cta_descrizione": "Richiedi una demo e valuta il risparmio per la tua azienda.",
+          "consigliata": true
+        },
+        "solo-soluzione": {
+          "headline_immagine": "DDT, ordini e fatture. Dal documento al gestionale.",
+          "sottotitolo_immagine": "Retica automatizza la lettura e l’inserimento dei dati.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Retica trasforma i documenti aziendali in dati strutturati, pronti per i tuoi sistemi. Automatizza lettura, estrazione e verifica delle informazioni senza sostituire il gestionale.",
+          "cta_descrizione": "Richiedi una demo sui tuoi documenti.",
+          "consigliata": false
+        }
+      }
+    },
+    {
+      "numero": 7,
+      "slug": "ddt-ordini-fornitori",
+      "cartella_drive": "P07_ddt-ordini-fornitori",
+      "tema": "Confronto tra DDT e ordini fornitori",
+      "target": "Tutte le Aziende",
+      "da_verificare": false,
+      "versioni": {
+        "problema-soluzione": {
+          "headline_immagine": "I DDT corrispondono davvero a ciò che hai ordinato?",
+          "sottotitolo_immagine": "Retica confronta automaticamente DDT e ordini fornitori, evidenziando eventuali discrepanze.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Quantità differenti e articoli non corrispondenti possono generare costi imprevisti. Retica confronta DDT e ordini fornitori, evidenziando le discrepanze da verificare.",
+          "cta_descrizione": "Richiedi una demo e scopri come automatizzare i controlli.",
+          "consigliata": false
+        },
+        "solo-soluzione": {
+          "headline_immagine": "Retica confronta DDT e ordini. Tu controlli le anomalie.",
+          "sottotitolo_immagine": "Automatizza le verifiche sui documenti dei tuoi fornitori.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Non serve ripetere manualmente gli stessi controlli su ogni documento. Retica confronta i dati dei DDT con gli ordini fornitori e segnala le differenze, così il team può concentrarsi sulle eccezioni.",
+          "cta_descrizione": "Richiedi una demo del confronto documentale.",
+          "consigliata": true
+        }
+      }
+    },
+    {
+      "numero": 8,
+      "slug": "ordini-listini",
+      "cartella_drive": "P08_ordini-listini",
+      "tema": "Confronto ordine cliente – listini",
+      "target": "Tutte le Aziende",
+      "da_verificare": true,
+      "versioni": {
+        "problema-soluzione": {
+          "headline_immagine": "Un prezzo sbagliato può costarti il margine.",
+          "sottotitolo_immagine": "Retica confronta automaticamente ordini clienti e listini, segnalando le differenze.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Acquisire un nuovo ordine è una buona notizia. Acquisirlo a un prezzo sbagliato, molto meno. Retica confronta i prezzi degli ordini clienti con i listini aziendali e segnala eventuali differenze.",
+          "cta_descrizione": "Richiedi una demo e scopri come tutelare i tuoi margini.",
+          "consigliata": true
+        },
+        "solo-soluzione": {
+          "headline_immagine": "Controlla i prezzi prima di confermare gli ordini.",
+          "sottotitolo_immagine": "Retica confronta automaticamente gli ordini clienti con i listini aziendali.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Retica automatizza il confronto tra prezzi negli ordini clienti e listini aziendali. Il tuo team può concentrarsi sulle differenze anziché verificare manualmente ogni articolo.",
+          "cta_descrizione": "Richiedi una demo del controllo prezzi.",
+          "consigliata": false
+        }
+      }
+    },
+    {
+      "numero": 9,
+      "slug": "listini-unita-misura",
+      "cartella_drive": "P09_listini-unita-misura",
+      "tema": "Inserimento listini e conversione unità di misura",
+      "target": "Tutte le Aziende",
+      "da_verificare": true,
+      "versioni": {
+        "problema-soluzione": {
+          "headline_immagine": "Un’unità di misura sbagliata può costarti caro.",
+          "sottotitolo_immagine": "Retica automatizza l’inserimento dei listini e la conversione delle unità di misura.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Acquisti a litri, vendi a confezioni? Le conversioni manuali possono generare errori su quantità e prezzi. Retica automatizza l’acquisizione dei listini e le conversioni secondo le tue regole.",
+          "cta_descrizione": "Richiedi una demo sui tuoi listini.",
+          "consigliata": false
+        },
+        "solo-soluzione": {
+          "headline_immagine": "Listini, pezzi, colli, metri. Automatizza anche le conversioni.",
+          "sottotitolo_immagine": "Retica acquisisce i listini e converte le unità di misura secondo le tue regole.",
+          "cta_immagine": "Richiedi una demo",
+          "descrizione_post": "Fornitori diversi, formati diversi, unità di misura diverse. Retica acquisisce i listini e converte i dati secondo le regole aziendali, preparandoli per il gestionale.",
+          "cta_descrizione": "Scopri come gestire i tuoi listini con Retica: richiedi una demo.",
+          "consigliata": true
+        }
+      }
+    }
+  ]
+}
