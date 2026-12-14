@@ -1,0 +1,114 @@
+{
+ "fonte": "04_Retica_Descrizioni_Caroselli_LinkedIn.docx",
+ "nota_cliente": "Prima della pubblicazione: confermare i controlli disponibili sulle bolle doganali, la disponibilità commerciale del confronto prezzi e le conversioni matematiche di quantità e prezzi unitari e delle unità di misura effettivamente supportate (distinte dalla sola associazione UM). Le integrazioni dipendono dalla configurazione del gestionale. I testi sono ipotesi da validare con campagne reali.",
+ "posts": [
+  {
+   "numero": 1,
+   "slug": "ddt-manuale",
+   "tema": "Inserimento DDT manuale",
+   "target": "Logistica e Trasporto",
+   "headline_apertura": "Quanto ti costa inserire i DDT a mano?",
+   "descrizione_post": "Quanto tempo dedica la tua azienda all’inserimento dei DDT? Scorri le immagini e scopri come Retica automatizza il processo, dal documento al gestionale.",
+   "cta_descrizione": "Richiedi una demo sui tuoi DDT.",
+   "card_problema": "Quanto tempo dedica la tua azienda all’inserimento dei DDT?",
+   "card_soluzione": "Retica automatizza il processo, dal documento al gestionale.",
+   "da_verificare": false
+  },
+  {
+   "numero": 2,
+   "slug": "documenti-doganali",
+   "tema": "Gestione bolle doganali",
+   "target": "Logistica e Trasporto",
+   "headline_apertura": "Un errore nei documenti doganali può costarti caro.",
+   "descrizione_post": "Errori di trascrizione nei documenti doganali possono generare costi aggiuntivi. Scorri le immagini e scopri come Retica acquisisce e supporta il controllo dei dati.",
+   "cta_descrizione": "Richiedi una demo sui tuoi documenti doganali.",
+   "card_problema": "Errori di trascrizione nei documenti doganali possono generare costi aggiuntivi.",
+   "card_soluzione": "Retica acquisisce e supporta il controllo dei dati.",
+   "da_verificare": true
+  },
+  {
+   "numero": 3,
+   "slug": "ordini-clienti",
+   "tema": "Inserimento ordini clienti",
+   "target": "Logistica e Trasporto",
+   "headline_apertura": "Gli ordini arrivano. Perché devi ancora ricopiarli?",
+   "descrizione_post": "Gli ordini clienti arrivano via email e PDF. Scorri le immagini e scopri come Retica automatizza l’acquisizione dei dati per il gestionale, riducendo il lavoro manuale.",
+   "cta_descrizione": "Richiedi una demo sui tuoi ordini.",
+   "card_problema": "Gli ordini clienti arrivano via email e PDF.",
+   "card_soluzione": "Retica automatizza l’acquisizione dei dati per il gestionale, riducendo il lavoro manuale.",
+   "da_verificare": false
+  },
+  {
+   "numero": 4,
+   "slug": "fatture-estere",
+   "tema": "Inserimento e gestione fatture estere",
+   "target": "Logistica e Trasporto",
+   "headline_apertura": "Fatture estere? Ancora da inserire a mano?",
+   "descrizione_post": "Fatture dei fornitori esteri ricevute fuori dallo SDI? Scorri le immagini e scopri come Retica automatizza l’acquisizione dei dati per il gestionale.",
+   "cta_descrizione": "Richiedi una demo sulle tue fatture estere.",
+   "card_problema": "Fatture dei fornitori esteri ricevute fuori dallo SDI?",
+   "card_soluzione": "Retica automatizza l’acquisizione dei dati per il gestionale.",
+   "da_verificare": false
+  },
+  {
+   "numero": 5,
+   "slug": "ordini-food",
+   "tema": "Inserimento ordini clienti",
+   "target": "Aziende Food",
+   "headline_apertura": "Nel food, gli ordini non possono aspettare.",
+   "descrizione_post": "Nel food, ogni ritardo nell’acquisizione degli ordini può rallentare le consegne. Scorri le immagini e scopri come Retica automatizza il passaggio dall’ordine al gestionale.",
+   "cta_descrizione": "Richiedi una demo sui tuoi ordini clienti.",
+   "card_problema": "Nel food, ogni ritardo nell’acquisizione degli ordini può rallentare le consegne.",
+   "card_soluzione": "Retica automatizza il passaggio dall’ordine al gestionale.",
+   "da_verificare": false
+  },
+  {
+   "numero": 6,
+   "slug": "ddt-ordini-fatture",
+   "tema": "Inserimento DDT, ordini e fatture",
+   "target": "Tutte le Aziende",
+   "headline_apertura": "Perché pagare per ricopiare dati che hai già?",
+   "descrizione_post": "Quanto costa ricopiare dati già presenti nei documenti? Scorri le immagini e scopri come Retica trasforma DDT, ordini e fatture in dati pronti per il gestionale.",
+   "cta_descrizione": "Richiedi una demo sui tuoi documenti.",
+   "card_problema": "Quanto costa ricopiare dati già presenti nei documenti?",
+   "card_soluzione": "Retica trasforma DDT, ordini e fatture in dati pronti per il gestionale.",
+   "da_verificare": false
+  },
+  {
+   "numero": 7,
+   "slug": "ddt-ordini-fornitori",
+   "tema": "Confronto tra DDT e ordini fornitori",
+   "target": "Tutte le Aziende",
+   "headline_apertura": "I DDT corrispondono davvero a ciò che hai ordinato?",
+   "descrizione_post": "Quantità differenti o articoli non corrispondenti? Scorri le immagini e scopri come Retica confronta DDT e ordini fornitori, evidenziando le discrepanze da verificare.",
+   "cta_descrizione": "Richiedi una demo del confronto documentale.",
+   "card_problema": "Quantità differenti o articoli non corrispondenti?",
+   "card_soluzione": "Retica confronta DDT e ordini fornitori, evidenziando le discrepanze da verificare.",
+   "da_verificare": false
+  },
+  {
+   "numero": 8,
+   "slug": "ordini-listini",
+   "tema": "Confronto ordine cliente – listini",
+   "target": "Tutte le Aziende",
+   "headline_apertura": "Un prezzo sbagliato può costarti il margine.",
+   "descrizione_post": "Un prezzo diverso dal listino può incidere sui margini. Scorri le immagini e scopri come Retica confronta i prezzi degli ordini clienti e segnala le differenze.",
+   "cta_descrizione": "Richiedi una demo del controllo prezzi.",
+   "card_problema": "Un prezzo diverso dal listino può incidere sui margini.",
+   "card_soluzione": "Retica confronta i prezzi degli ordini clienti e segnala le differenze.",
+   "da_verificare": true
+  },
+  {
+   "numero": 9,
+   "slug": "listini-unita-misura",
+   "tema": "Inserimento listini e conversione unità di misura",
+   "target": "Tutte le Aziende",
+   "headline_apertura": "Acquisti a colli e vendi a pezzi?",
+   "descrizione_post": "Acquisti e vendi con unità di misura diverse? Scorri le immagini e scopri come Retica acquisisce i listini fornitori e automatizza le conversioni di quantità, prezzi e unità di misura secondo le tue regole.",
+   "cta_descrizione": "Richiedi una demo sui tuoi listini.",
+   "card_problema": "Acquisti e vendi con unità di misura diverse?",
+   "card_soluzione": "Retica acquisisce i listini fornitori e automatizza le conversioni di quantità, prezzi e unità di misura secondo le tue regole.",
+   "da_verificare": true
+  }
+ ]
+}

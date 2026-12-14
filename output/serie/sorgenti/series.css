@@ -93,3 +93,8 @@
 .art{margin:18px 0 22px}
 .obj:has(.pin) .ddt .head .r{padding-right:30px}
 .mail .mh{padding:12px 22px 6px}.mail .mh div{margin-bottom:3px}
+/* fix 1:1 (mode s): intestazione documento troncata */
+.scene.ms .ddt .head{gap:12px}
+.scene.ms .ddt .head b{font-size:21px}
+.scene.ms .ddt .head small{font-size:16px}
+.scene.ms .ddt .num{font-size:18px}

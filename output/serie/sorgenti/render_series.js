@@ -26,6 +26,8 @@ fs.mkdirSync(HI,{recursive:true}); fs.mkdirSync(QA,{recursive:true});
       if(r.left<x0||r.top<y0||r.right>x1||r.bottom>y1) out.issues.push('fuori safe: '+e.className+' '+(e.textContent||'').slice(0,20));
       if(isScene&&(r.left<art.left-8||r.right>art.right+8||r.top<art.top-8||r.bottom>art.bottom+8)&&!e.matches('.pin')) out.issues.push('scena fuori art: '+e.className);
     });
+
+    cv.querySelectorAll('.ddt').forEach(e=>{const er=e.getBoundingClientRect(); e.querySelectorAll('.head *, .band span, .row span').forEach(k=>{const r=k.getBoundingClientRect(); if(r.width>0&&r.right>er.right-8) out.issues.push('testo documento troncato: '+k.textContent.slice(0,24));});});
     // 2) testo troncato (overflow) nei blocchi testuali
     cv.querySelectorAll('.h1,.sub,.cta,.tag,.ddt .row span,.erp .tr span,.band span,.th span').forEach(e=>{ if(e.scrollWidth>e.clientWidth+2&&e.clientWidth>0&&getComputedStyle(e).display!=='inline') out.issues.push('overflow: '+e.className+' '+e.textContent.slice(0,20)); });
     // 3) sovrapposizione hd / art / ft

@@ -22,7 +22,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.799"
+   "scale": "0.811"
   },
   {
    "stem": "retica_li_p01_ddt-manuale_solo-soluzione_4x5",
@@ -38,7 +38,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.751"
+   "scale": "0.762"
   },
   {
    "stem": "retica_li_p02_bolle-doganali_problema-soluzione_4x5",
@@ -54,7 +54,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.751"
+   "scale": "0.762"
   },
   {
    "stem": "retica_li_p02_bolle-doganali_solo-soluzione_4x5",
@@ -70,7 +70,7 @@
    "msg": [],
    "fs": "58",
    "lines": 3,
-   "scale": "0.705"
+   "scale": "0.715"
   },
   {
    "stem": "retica_li_p03_ordini-trasporto_problema-soluzione_4x5",
@@ -118,7 +118,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.799"
+   "scale": "0.811"
   },
   {
    "stem": "retica_li_p04_fatture_solo-soluzione_4x5",
@@ -134,7 +134,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.799"
+   "scale": "0.811"
   },
   {
    "stem": "retica_li_p05_ordini-clienti_problema-soluzione_4x5",
@@ -150,7 +150,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.751"
+   "scale": "0.762"
   },
   {
    "stem": "retica_li_p05_ordini-clienti_solo-soluzione_4x5",
@@ -166,7 +166,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.799"
+   "scale": "0.811"
   },
   {
    "stem": "retica_li_p06_ddt-ordini-fatture_problema-soluzione_4x5",
@@ -214,7 +214,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.840"
+   "scale": "0.841"
   },
   {
    "stem": "retica_li_p07_ddt-ordini-fornitori_solo-soluzione_4x5",
@@ -230,7 +230,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.893"
+   "scale": "0.895"
   },
   {
    "stem": "retica_li_p08_ordini-listini_problema-soluzione_4x5",
@@ -246,7 +246,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.840"
+   "scale": "0.841"
   },
   {
    "stem": "retica_li_p08_ordini-listini_solo-soluzione_4x5",
@@ -262,7 +262,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.893"
+   "scale": "0.895"
   },
   {
    "stem": "retica_li_p09_listini-unita-misura_problema-soluzione_4x5",
@@ -278,7 +278,7 @@
    "msg": [],
    "fs": "58",
    "lines": 2,
-   "scale": "0.751"
+   "scale": "0.762"
   },
   {
    "stem": "retica_li_p09_listini-unita-misura_solo-soluzione_4x5",
@@ -294,7 +294,7 @@
    "msg": [],
    "fs": "58",
    "lines": 3,
-   "scale": "0.657"
+   "scale": "0.667"
   }
  ],
  "errori": 0
