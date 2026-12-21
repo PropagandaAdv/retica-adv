@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
+<div class="canvas f45" id="cv" style="height:1350px" data-hnat="727" data-id="P01-PS">
+<div class="head" id="hd"><h1 class="h1"><span class="p">Quanto ti costa inserire i DDT a mano?</span></h1><p class="sub" id="sub">Retica automatizza l’inserimento dei DDT nel tuo gestionale.</p></div>
+<div class="scene" id="sc" style="height:727px"><div class="doc" style="left:168px;top:0;width:661px;height:331px;">
+<div class="hd"><div><b>Trasporti Esempio Srl</b><small>Via Roma 12 · Modena</small></div><div class="r"><b>Documento di trasporto</b><span class="num">N° 1042 · 12/03</span></div></div>
+<div class="band" style="grid-template-columns:306px 1fr auto;gap:10px"><span>ARTICOLO</span><span>CODICE</span><span>Q.TÀ</span></div><div class="row" style="grid-template-columns:306px 1fr auto;gap:10px"><span>Pallet EPAL 80×120</span><span>PL-8012</span><span>24</span></div><div class="row copying" style="grid-template-columns:306px 1fr auto;gap:10px"><span>Cartone doppia onda</span><span>CT-2210</span><span>120<i class="cursor"></i></span></div><div class="row" style="grid-template-columns:306px 1fr auto;gap:10px"><span>Film estensibile</span><span>FL-0500</span><span>36</span></div><div class="row" style="grid-template-columns:306px 1fr auto;gap:10px"><span>Nastro adesivo 50 mm</span><span>NA-5050</span><span>72</span></div></div><div class="badge" style="left:500px;top:326px"><img src="assets/retica-icona.png"></div><div class="erp" style="left:252px;top:430px;width:660px;height:297px"><div class="bar"><span class="dots"><i></i><i></i><i></i></span>Gestionale · Carico merce</div>
+<div class="body"><div class="th" style="grid-template-columns:315px 1fr auto;gap:10px"><span>ARTICOLO</span><span>CODICE</span><span>Q.TÀ</span></div><div class="tr" style="grid-template-columns:315px 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div><div class="tr" style="grid-template-columns:315px 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div><div class="tr" style="grid-template-columns:315px 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div><div class="tr" style="grid-template-columns:315px 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div></div></div></div>
+<img class="logo" src="assets/logo-retica-colore.png" alt="Retica">
+<div class="cta">Richiedi una demo<svg viewBox="0 0 30 30"><path d="M5 15h19M16 7l8 8-8 8" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<script>
+// scala scena: s = (BOTTOM - fine testata - GAP) / altezza naturale  (come nelle grafiche approvate)
+document.fonts.load('700 68px Poppins').then(()=>document.fonts.ready).then(()=>{
+const cv=document.getElementById('cv'),hd=document.getElementById('hd'),sc=document.getElementById('sc');
+const hb=hd.getBoundingClientRect().bottom+window.scrollY, hn=+cv.dataset.hnat;
+const st=hb+46; const s=(1113-st)/hn;
+sc.style.top=st+'px'; sc.style.transform='scale('+s+')';
+cv.dataset.scale=s.toFixed(4); cv.dataset.hb=hb.toFixed(1); cv.dataset.lines=Math.round(document.querySelector('.h1').getBoundingClientRect().height/75); document.body.dataset.ready='1';});
+</script></body></html>

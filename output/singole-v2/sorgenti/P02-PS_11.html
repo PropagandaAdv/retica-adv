@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
+<div class="canvas f11" id="cv" style="height:1080px" data-hnat="639" data-id="P02-PS">
+<div class="head" id="hd"><h1 class="h1"><span class="p">Un errore nei documenti doganali può costarti caro.</span></h1><p class="sub" id="sub">Retica automatizza l’estrazione e il controllo dei dati delle bolle doganali.</p></div>
+<div class="scene" id="sc" style="height:639px"><div class="doc" style="left:100px;top:0;width:661px;height:286px;">
+<div class="hd"><div><b>Esempio Import Srl</b><small>Porto di Genova</small></div><div class="r"><b>Dichiarazione doganale</b><span class="num">MRN 24IT0017</span></div></div>
+<div class="band" style="grid-template-columns:306px 1fr auto;gap:10px"><span>MERCE</span><span>ORIGINE</span><span>PESO</span></div><div class="row" style="grid-template-columns:306px 1fr auto;gap:10px"><span>Componenti auto</span><span>TR</span><span>420 kg</span></div><div class="row copying" style="grid-template-columns:306px 1fr auto;gap:10px"><span>Ricambi macchina</span><span>DE</span><span>310 kg<i class="cursor"></i></span></div><div class="row" style="grid-template-columns:306px 1fr auto;gap:10px"><span>Tessuti tecnici</span><span>CN</span><span>180 kg</span></div></div><div class="alert" style="left:539px;top:-13px">!</div><div class="badge" style="left:500px;top:281px"><img src="assets/retica-icona.png"></div><div class="erp" style="left:320px;top:386px;width:660px;height:253px"><div class="bar"><span class="dots"><i></i><i></i><i></i></span>Gestionale · Bolle doganali</div>
+<div class="body"><div class="th" style="grid-template-columns:315px 1fr auto;gap:10px"><span>MERCE</span><span>ORIGINE</span><span>PESO</span></div><div class="tr" style="grid-template-columns:315px 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div><div class="tr" style="grid-template-columns:315px 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div><div class="tr" style="grid-template-columns:315px 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div></div></div></div>
+<img class="logo" src="assets/logo-retica-colore.png" alt="Retica">
+<div class="cta">Richiedi una demo<svg viewBox="0 0 30 30"><path d="M5 15h19M16 7l8 8-8 8" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<script>
+// scala scena: s = (BOTTOM - fine testata - GAP) / altezza naturale  (come nelle grafiche approvate)
+document.fonts.load('700 68px Poppins').then(()=>document.fonts.ready).then(()=>{
+const cv=document.getElementById('cv'),hd=document.getElementById('hd'),sc=document.getElementById('sc');
+const hb=hd.getBoundingClientRect().bottom+window.scrollY, hn=+cv.dataset.hnat;
+const st=hb+46; const s=(855-st)/hn;
+sc.style.top=st+'px'; sc.style.transform='scale('+s+')';
+cv.dataset.scale=s.toFixed(4); cv.dataset.hb=hb.toFixed(1); cv.dataset.lines=Math.round(document.querySelector('.h1').getBoundingClientRect().height/64); document.body.dataset.ready='1';});
+</script></body></html>

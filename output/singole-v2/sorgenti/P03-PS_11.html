@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
+<div class="canvas f11" id="cv" style="height:1080px" data-hnat="652" data-id="P03-PS">
+<div class="head" id="hd"><h1 class="h1"><span class="p">Gli ordini arrivano.</span><span class="p b">Perché devi ancora ricopiarli?</span></h1><p class="sub" id="sub">Retica automatizza l’inserimento degli ordini clienti nel gestionale.</p></div>
+<div class="scene" id="sc" style="height:652px"><div class="tag" style="left:149px;top:-26px;height:36px;font-size:17px">Email</div>
+<div class="mail" style="left:135px;top:0;width:608px;height:330px"><div class="tb"><span class="dots"><i></i><i></i><i></i></span>Posta in arrivo</div>
+<div class="meta"><div><span class="k">DA</span>ordini@cliente-esempio.it</div><div><span class="k">A</span>ordini@azienda-esempio.it</div><div><span class="k">OGGETTO</span>Ordine cliente</div></div>
+<div class="mband" style="grid-template-columns:1fr 1fr auto;gap:10px"><span>PRODOTTO</span><span>FORMATO</span><span>Q.TÀ</span></div><div class="mrow" style="grid-template-columns:1fr 1fr auto;gap:10px"><span>Mozzarella</span><span>250 g</span><span>40</span></div><div class="mrow copying" style="grid-template-columns:1fr 1fr auto;gap:10px"><span>Pasta fresca</span><span>500 g</span><span>60<i class="cursor"></i></span></div><div class="mrow" style="grid-template-columns:1fr 1fr auto;gap:10px"><span>Olio extravergine</span><span>1 L</span><span>24</span></div>
+<div class="att"><svg viewBox="0 0 16 20"><path d="M2 1h8l4 4v14H2z" fill="none" stroke="#2F5FD0" stroke-width="1.8" stroke-linejoin="round"/></svg>ordine-cliente.pdf</div></div><div class="badge" style="left:500px;top:322px"><img src="assets/retica-icona.png"></div><div class="erp c41" style="left:337px;top:420px;width:608px;height:232px"><div class="bar"><span class="dots"><i></i><i></i><i></i></span>Gestionale · Ordini clienti</div>
+<div class="body"><div class="th" style="grid-template-columns:1fr 1fr auto;gap:10px"><span>PRODOTTO</span><span>FORMATO</span><span>Q.TÀ</span></div><div class="tr" style="grid-template-columns:1fr 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div><div class="tr" style="grid-template-columns:1fr 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div><div class="tr" style="grid-template-columns:1fr 1fr auto;gap:10px"><span><i class="empty" style="width:100%"></i></span><span><i class="empty" style="width:55%"></i></span><span><i class="empty" style="width:40%"></i></span></div></div></div></div>
+<img class="logo" src="assets/logo-retica-colore.png" alt="Retica">
+<div class="cta">Richiedi una demo<svg viewBox="0 0 30 30"><path d="M5 15h19M16 7l8 8-8 8" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+<script>
+// scala scena: s = (BOTTOM - fine testata - GAP) / altezza naturale  (come nelle grafiche approvate)
+document.fonts.load('700 68px Poppins').then(()=>document.fonts.ready).then(()=>{
+const cv=document.getElementById('cv'),hd=document.getElementById('hd'),sc=document.getElementById('sc');
+const hb=hd.getBoundingClientRect().bottom+window.scrollY, hn=+cv.dataset.hnat;
+const st=hb+46; const s=(855-st)/hn;
+sc.style.top=st+'px'; sc.style.transform='scale('+s+')';
+cv.dataset.scale=s.toFixed(4); cv.dataset.hb=hb.toFixed(1); cv.dataset.lines=Math.round(document.querySelector('.h1').getBoundingClientRect().height/64); document.body.dataset.ready='1';});
+</script></body></html>

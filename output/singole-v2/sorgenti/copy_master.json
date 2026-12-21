@@ -1,0 +1,723 @@
+{
+ "_meta": "Testi approvati dal cliente il 14/12/2026 (01_Retica_Testi_Immagini_LinkedIn.docx). 'old' = versione del 9/12, solo per la calibrazione.",
+ "data": {
+  "ddt": {
+   "doc": {
+    "azienda": "Trasporti Esempio Srl",
+    "via": "Via Roma 12 · Modena",
+    "titolo": "Documento di trasporto",
+    "num": "N° 1042 · 12/03",
+    "cols": [
+     "ARTICOLO",
+     "CODICE",
+     "Q.TÀ"
+    ],
+    "grid": "306px 1fr auto",
+    "copy": 1,
+    "rows": [
+     [
+      "Pallet EPAL 80×120",
+      "PL-8012",
+      "24"
+     ],
+     [
+      "Cartone doppia onda",
+      "CT-2210",
+      "120"
+     ],
+     [
+      "Film estensibile",
+      "FL-0500",
+      "36"
+     ],
+     [
+      "Nastro adesivo 50 mm",
+      "NA-5050",
+      "72"
+     ]
+    ]
+   },
+   "erp": {
+    "title": "Gestionale · Carico merce",
+    "cols": [
+     "ARTICOLO",
+     "CODICE",
+     "Q.TÀ"
+    ],
+    "grid": "315px 1fr auto",
+    "bold_all": false,
+    "rows": [
+     [
+      "Pallet EPAL 80×120",
+      "PL-8012",
+      "24"
+     ],
+     [
+      "Cartone doppia onda",
+      "CT-2210",
+      "120"
+     ],
+     [
+      "Film estensibile",
+      "FL-0500",
+      "36"
+     ],
+     [
+      "Nastro adesivo 50 mm",
+      "NA-5050",
+      "72"
+     ]
+    ]
+   }
+  },
+  "customs": {
+   "doc": {
+    "azienda": "Esempio Import Srl",
+    "via": "Porto di Genova",
+    "titolo": "Dichiarazione doganale",
+    "num": "MRN 24IT0017",
+    "cols": [
+     "MERCE",
+     "ORIGINE",
+     "PESO"
+    ],
+    "grid": "306px 1fr auto",
+    "copy": 1,
+    "rows": [
+     [
+      "Componenti auto",
+      "TR",
+      "420 kg"
+     ],
+     [
+      "Ricambi macchina",
+      "DE",
+      "310 kg"
+     ],
+     [
+      "Tessuti tecnici",
+      "CN",
+      "180 kg"
+     ],
+     [
+      "Imballi in legno",
+      "PL",
+      "95 kg"
+     ]
+    ]
+   },
+   "erp": {
+    "title": "Gestionale · Bolle doganali",
+    "cols": [
+     "MERCE",
+     "ORIGINE",
+     "PESO"
+    ],
+    "grid": "315px 1fr auto",
+    "rows": [
+     [
+      "a",
+      "b",
+      "c"
+     ],
+     [
+      "a",
+      "b",
+      "c"
+     ],
+     [
+      "a",
+      "b",
+      "c"
+     ],
+     [
+      "a",
+      "b",
+      "c"
+     ]
+    ]
+   },
+   "alert": true
+  },
+  "invoice_it": {
+   "doc": {
+    "azienda": "Fornitore Esempio Srl",
+    "via": "Via Verdi 5 · Reggio Emilia",
+    "titolo": "Fattura",
+    "num": "N° 2024/318",
+    "cols": [
+     "DESCRIZIONE",
+     "Q.TÀ",
+     "IMPORTO"
+    ],
+    "grid": "315px 1fr auto",
+    "copy": 1,
+    "rows": [
+     [
+      "Servizio di trasporto",
+      "1",
+      "€ 480,00"
+     ],
+     [
+      "Movimentazione merce",
+      "2",
+      "€ 160,00"
+     ],
+     [
+      "Stoccaggio pallet",
+      "10",
+      "€ 220,00"
+     ],
+     [
+      "Imballaggi",
+      "4",
+      "€ 96,00"
+     ]
+    ]
+   },
+   "erp": {
+    "title": "Gestionale · Fatture",
+    "cols": [
+     "DESCRIZIONE",
+     "Q.TÀ",
+     "IMPORTO"
+    ],
+    "grid": "325px 1fr auto",
+    "bold_mid": false,
+    "rows": [
+     [
+      "Servizio di trasporto",
+      "1",
+      "€ 480,00"
+     ],
+     [
+      "Movimentazione merce",
+      "2",
+      "€ 160,00"
+     ],
+     [
+      "Stoccaggio pallet",
+      "10",
+      "€ 220,00"
+     ],
+     [
+      "Imballaggi",
+      "4",
+      "€ 96,00"
+     ]
+    ]
+   }
+  },
+  "invoice_en": {
+   "doc": {
+    "azienda": "Supplier Example Ltd",
+    "via": "Rotterdam · NL",
+    "titolo": "Invoice",
+    "num": "N° 2024/318",
+    "cols": [
+     "DESCRIZIONE",
+     "Q.TÀ",
+     "IMPORTO"
+    ],
+    "grid": "315px 1fr auto",
+    "copy": 1,
+    "rows": [
+     [
+      "Freight service",
+      "1",
+      "€ 480,00"
+     ],
+     [
+      "Handling",
+      "2",
+      "€ 160,00"
+     ],
+     [
+      "Pallet storage",
+      "10",
+      "€ 220,00"
+     ],
+     [
+      "Packaging",
+      "4",
+      "€ 96,00"
+     ]
+    ]
+   },
+   "erp": {
+    "title": "Gestionale · Fatture",
+    "cols": [
+     "DESCRIZIONE",
+     "Q.TÀ",
+     "IMPORTO"
+    ],
+    "grid": "325px 1fr auto",
+    "rows": [
+     [
+      "Freight service",
+      "1",
+      "€ 480,00"
+     ],
+     [
+      "Handling",
+      "2",
+      "€ 160,00"
+     ],
+     [
+      "Pallet storage",
+      "10",
+      "€ 220,00"
+     ],
+     [
+      "Packaging",
+      "4",
+      "€ 96,00"
+     ]
+    ]
+   }
+  },
+  "food": {
+   "doc": {
+    "azienda": "Ristorante Esempio",
+    "via": "Via Po 3 · Parma",
+    "titolo": "Ordine cliente",
+    "num": "N° 5531",
+    "cols": [
+     "PRODOTTO",
+     "FORMATO",
+     "Q.TÀ"
+    ],
+    "grid": "298px 1fr auto",
+    "copy": 1,
+    "rows": [
+     [
+      "Mozzarella",
+      "250 g",
+      "40"
+     ],
+     [
+      "Pasta fresca",
+      "500 g",
+      "60"
+     ],
+     [
+      "Olio extravergine",
+      "1 L",
+      "24"
+     ],
+     [
+      "Pomodori pelati",
+      "2,5 kg",
+      "30"
+     ]
+    ]
+   },
+   "erp": {
+    "title": "Gestionale · Ordini clienti",
+    "cols": [
+     "PRODOTTO",
+     "FORMATO",
+     "Q.TÀ"
+    ],
+    "grid": "307px 1fr auto",
+    "rows": [
+     [
+      "Mozzarella",
+      "250 g",
+      "40"
+     ],
+     [
+      "Pasta fresca",
+      "500 g",
+      "60"
+     ],
+     [
+      "Olio extravergine",
+      "1 L",
+      "24"
+     ],
+     [
+      "Pomodori pelati",
+      "2,5 kg",
+      "30"
+     ]
+    ]
+   }
+  },
+  "listini": {
+   "doc": {
+    "azienda": "Fornitore Esempio Srl",
+    "via": "Via Verdi 5 · Reggio Emilia",
+    "titolo": "Listino",
+    "num": "2024",
+    "cols": [
+     "ARTICOLO",
+     "UNITÀ",
+     "PREZZO"
+    ],
+    "grid": "291px 1fr auto",
+    "copy": 1,
+    "rows": [
+     [
+      "Olio extravergine",
+      "L",
+      "€ 7,90"
+     ],
+     [
+      "Pasta fresca",
+      "colli",
+      "€ 24,00"
+     ],
+     [
+      "Tubo corrugato",
+      "m",
+      "€ 1,80"
+     ],
+     [
+      "Pomodori pelati",
+      "pz",
+      "€ 3,10"
+     ]
+    ]
+   },
+   "erp": {
+    "title": "Gestionale · Listini",
+    "cols": [
+     "ARTICOLO",
+     "UNITÀ",
+     "PREZZO"
+    ],
+    "grid": "299px 1fr auto",
+    "warn": 1,
+    "rows": [
+     [
+      "Olio extravergine",
+      "pz",
+      "€ 7,90"
+     ],
+     [
+      "Pasta fresca",
+      "pz",
+      "€ 2,00"
+     ],
+     [
+      "Tubo corrugato",
+      "pz",
+      "€ 1,80"
+     ],
+     [
+      "Pomodori pelati",
+      "pz",
+      "€ 3,10"
+     ]
+    ]
+   }
+  },
+  "orders": {
+   "mail": {
+    "da": "ordini@cliente-esempio.it",
+    "a": "ordini@azienda-esempio.it",
+    "oggetto": "Ordine cliente",
+    "cols": [
+     "PRODOTTO",
+     "FORMATO",
+     "Q.TÀ"
+    ],
+    "grid": "1fr 1fr auto",
+    "copy": 1,
+    "att": "ordine-cliente.pdf",
+    "rows": [
+     [
+      "Mozzarella",
+      "250 g",
+      "40"
+     ],
+     [
+      "Pasta fresca",
+      "500 g",
+      "60"
+     ],
+     [
+      "Olio extravergine",
+      "1 L",
+      "24"
+     ]
+    ]
+   },
+   "erp": {
+    "title": "Gestionale · Ordini clienti",
+    "cols": [
+     "PRODOTTO",
+     "FORMATO",
+     "Q.TÀ"
+    ],
+    "grid": "1fr 1fr auto",
+    "rows": [
+     [
+      "Mozzarella",
+      "250 g",
+      "40"
+     ],
+     [
+      "Pasta fresca",
+      "500 g",
+      "60"
+     ],
+     [
+      "Olio extravergine",
+      "1 L",
+      "24"
+     ],
+     [
+      "Pomodori pelati",
+      "2,5 kg",
+      "30"
+     ]
+    ]
+   }
+  },
+  "compare": {
+   "cards": [
+    {
+     "t": "DDT",
+     "n": "N° 1042",
+     "rows": [
+      [
+       "Pallet EPAL",
+       "24"
+      ],
+      [
+       "Cartone onda",
+       "118"
+      ],
+      [
+       "Film estensib.",
+       "36"
+      ],
+      [
+       "Nastro adesivo",
+       "72"
+      ]
+     ]
+    },
+    {
+     "t": "Ordine",
+     "n": "N° 7731",
+     "rows": [
+      [
+       "Pallet EPAL",
+       "24"
+      ],
+      [
+       "Cartone onda",
+       "120"
+      ],
+      [
+       "Film estensib.",
+       "36"
+      ],
+      [
+       "Nastro adesivo",
+       "72"
+      ]
+     ]
+    }
+   ],
+   "erp": {
+    "title": "Gestionale · Confronto",
+    "cols": [
+     "ARTICOLO",
+     "DDT",
+     "ORDINE"
+    ],
+    "warn": 1,
+    "rows": [
+     [
+      "Pallet EPAL",
+      "24",
+      "24"
+     ],
+     [
+      "Cartone onda",
+      "118",
+      "120"
+     ],
+     [
+      "Film estensib.",
+      "36",
+      "36"
+     ],
+     [
+      "Nastro adesivo",
+      "72",
+      "72"
+     ]
+    ]
+   }
+  }
+ },
+ "items": {
+  "P01-PS": {
+   "scene": "docerp",
+   "mode": "PS",
+   "data": "ddt",
+   "twotone": false,
+   "head": [
+    "Quanto ti costa inserire i DDT a mano?"
+   ],
+   "sub": "Retica automatizza l’inserimento dei DDT nel tuo gestionale."
+  },
+  "P01-S": {
+   "scene": "docerp",
+   "mode": "S",
+   "data": "ddt",
+   "twotone": true,
+   "head": [
+    "Dal DDT al gestionale.",
+    "In automatico."
+   ],
+   "sub": "Retica legge i DDT e trasferisce i dati al tuo gestionale.",
+   "old": {
+    "sub": "Retica legge ed estrae i dati, riducendo le attività di inserimento manuale."
+   }
+  },
+  "P02-PS": {
+   "scene": "docerp",
+   "mode": "PS",
+   "data": "customs",
+   "twotone": false,
+   "head": [
+    "Un errore nei documenti doganali può costarti caro."
+   ],
+   "sub": "Retica automatizza l’estrazione e il controllo dei dati delle bolle doganali.",
+   "old": {
+    "head": [
+     "Un errore in dogana può fermare la merce."
+    ],
+    "sub": "Automatizza l’estrazione e il controllo dei dati delle bolle doganali con Retica."
+   }
+  },
+  "P04-PS": {
+   "scene": "docerp",
+   "mode": "PS",
+   "data": "invoice_en",
+   "twotone": true,
+   "head": [
+    "Fatture estere?",
+    "Ancora da inserire a mano?"
+   ],
+   "sub": "Retica automatizza l’acquisizione delle fatture ricevute fuori dal circuito SDI.",
+   "old": {
+    "data": "invoice_it",
+    "head": [
+     "Fatture digitali.",
+     "Lavoro ancora manuale?"
+    ],
+    "sub": "Retica automatizza l’acquisizione e il controllo dei dati delle fatture."
+   }
+  },
+  "P04-S": {
+   "scene": "docerp",
+   "mode": "S",
+   "data": "invoice_en",
+   "twotone": true,
+   "head": [
+    "Dalla fattura estera al gestionale.",
+    "In automatico."
+   ],
+   "sub": "Retica legge ed estrae i dati delle fatture dei tuoi fornitori esteri.",
+   "old": {
+    "data": "invoice_it",
+    "head": [
+     "Meno inserimento manuale.",
+     "Più controllo sulle fatture."
+    ],
+    "sub": "Retica automatizza l’acquisizione dei dati per il tuo gestionale."
+   }
+  },
+  "P05-S": {
+   "scene": "docerp",
+   "mode": "S",
+   "data": "food",
+   "twotone": true,
+   "head": [
+    "Più ordini gestiti.",
+    "Meno lavoro manuale."
+   ],
+   "sub": "Retica automatizza l’inserimento degli ordini della tua azienda alimentare.",
+   "old": {
+    "sub": "Retica automatizza l’inserimento degli ordini clienti delle aziende food."
+   }
+  },
+  "P09-PS": {
+   "scene": "docerp",
+   "mode": "PS",
+   "data": "listini",
+   "twotone": false,
+   "head": [
+    "Acquisti a colli e vendi a pezzi?"
+   ],
+   "sub": "Automatizza le conversioni con Retica.",
+   "old": {
+    "head": [
+     "Un’unità di misura sbagliata può costarti caro."
+    ],
+    "sub": "Retica automatizza l’inserimento dei listini e la conversione delle unità di misura."
+   }
+  },
+  "P09-S": {
+   "scene": "docerp",
+   "mode": "S",
+   "data": "listini",
+   "twotone": true,
+   "head": [
+    "Dalle unità di acquisto a quelle di vendita.",
+    "In automatico."
+   ],
+   "sub": "Retica acquisisce i listini e automatizza le conversioni secondo le tue regole.",
+   "old": {
+    "head": [
+     "Listini, pezzi, colli, metri.",
+     "Automatizza anche le conversioni."
+    ],
+    "sub": "Retica acquisisce i listini e converte le unità di misura secondo le tue regole."
+   }
+  },
+  "P03-PS": {
+   "scene": "email",
+   "mode": "PS",
+   "data": "orders",
+   "twotone": true,
+   "head": [
+    "Gli ordini arrivano.",
+    "Perché devi ancora ricopiarli?"
+   ],
+   "sub": "Retica automatizza l’inserimento degli ordini clienti nel gestionale.",
+   "old": {
+    "sub": "Retica automatizza l’inserimento degli ordini di trasporto nel gestionale."
+   }
+  },
+  "P03-S": {
+   "scene": "email",
+   "mode": "S",
+   "data": "orders",
+   "twotone": true,
+   "head": [
+    "Dall’email al gestionale.",
+    "Ordini clienti in automatico."
+   ],
+   "sub": "Gestisci più ordini con meno lavoro amministrativo."
+  },
+  "P07-S": {
+   "scene": "compare",
+   "mode": "S",
+   "data": "compare",
+   "twotone": true,
+   "head": [
+    "Retica confronta DDT e ordini.",
+    "Tu controlli le anomalie."
+   ],
+   "sub": "Meno verifiche manuali. Maggiore controllo sulle forniture."
+  }
+ }
+}
