@@ -1,0 +1,353 @@
+{
+ "P01": {
+  "prodotto": "Inserimento DDT manuale",
+  "target": "Logistica e Trasporto",
+  "cards": [
+   {
+    "n": 1,
+    "ruolo": "Problema",
+    "titolo": "Quanto ti costa inserire i DDT a mano?",
+    "testo": "Ogni riga ricopiata è tempo sottratto al tuo business.",
+    "nav": "Scopri come →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 2,
+    "ruolo": "Soluzione",
+    "titolo": "Retica legge automaticamente i tuoi DDT.",
+    "testo": "L’intelligenza artificiale interpreta documenti con formati e strutture differenti.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 3,
+    "ruolo": "Automazione",
+    "titolo": "Retica estrae e verifica i dati.",
+    "testo": "Articoli, codici e quantità diventano dati strutturati, pronti per il gestionale.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 4,
+    "ruolo": "Beneficio",
+    "titolo": "Dal DDT al gestionale. In automatico.",
+    "testo": "Meno lavoro manuale. Meno errori di inserimento. Senza sostituire il tuo gestionale.",
+    "nav": "Richiedi una demo sui tuoi DDT →",
+    "navtype": "CTA"
+   }
+  ],
+  "grafica": "Mantieni lo stesso DDT lungo la sequenza: documento, scansione, campi estratti, gestionale popolato."
+ },
+ "P02": {
+  "prodotto": "Gestione bolle doganali",
+  "target": "Logistica e Trasporto",
+  "cards": [
+   {
+    "n": 1,
+    "ruolo": "Problema",
+    "titolo": "Un errore nei documenti doganali può costarti caro.",
+    "testo": "Ritardi e correzioni documentali possono aumentare i costi delle spedizioni.",
+    "nav": "Scopri come →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 2,
+    "ruolo": "Soluzione",
+    "titolo": "Retica legge le bolle doganali.",
+    "testo": "L’intelligenza artificiale acquisisce le informazioni contenute nei documenti.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 3,
+    "ruolo": "Automazione",
+    "titolo": "Estrazione automatica. Dati sotto controllo.",
+    "testo": "Retica struttura le informazioni e supporta le verifiche documentali.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 4,
+    "ruolo": "Beneficio",
+    "titolo": "Meno trascrizioni. Più controllo sui dati doganali.",
+    "testo": "Velocizza l’elaborazione delle bolle doganali e riduci gli errori di trascrizione.",
+    "nav": "Richiedi una demo sui tuoi documenti doganali →",
+    "navtype": "CTA"
+   }
+  ],
+  "grafica": "Mostra una bolla doganale, i campi acquisiti e il risultato nel sistema aziendale. Non rappresentare uno sdoganamento automatico."
+ },
+ "P03": {
+  "prodotto": "Inserimento ordini clienti",
+  "target": "Logistica e Trasporto",
+  "cards": [
+   {
+    "n": 1,
+    "ruolo": "Problema",
+    "titolo": "Gli ordini arrivano. Perché devi ancora ricopiarli?",
+    "testo": "Ordini clienti ricevuti via email e PDF, ancora da inserire manualmente nel gestionale.",
+    "nav": "Scopri come →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 2,
+    "ruolo": "Soluzione",
+    "titolo": "I tuoi clienti inviano gli ordini. Retica li legge.",
+    "testo": "L’intelligenza artificiale automatizza la lettura degli ordini ricevuti in formati differenti.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 3,
+    "ruolo": "Automazione",
+    "titolo": "Retica estrae e verifica i dati.",
+    "testo": "Indirizzi, date e riferimenti diventano dati strutturati, pronti per il gestionale.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 4,
+    "ruolo": "Beneficio",
+    "titolo": "Più ordini gestiti. Meno lavoro amministrativo.",
+    "testo": "Riduci il lavoro manuale e gli errori di trascrizione, recuperando tempo per attività a maggiore valore aggiunto.",
+    "nav": "Richiedi una demo sui tuoi ordini →",
+    "navtype": "CTA"
+   }
+  ],
+  "grafica": "Mostra email e ordine cliente, poi indirizzi, date e riferimenti di ritiro/consegna e gestionale."
+ },
+ "P04": {
+  "prodotto": "Inserimento e gestione fatture estere",
+  "target": "Logistica e Trasporto",
+  "cards": [
+   {
+    "n": 1,
+    "ruolo": "Problema",
+    "titolo": "Fatture estere? Ancora da inserire a mano?",
+    "testo": "Le fatture ricevute fuori dal circuito SDI possono richiedere attività di inserimento manuale.",
+    "nav": "Scopri come →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 2,
+    "ruolo": "Soluzione",
+    "titolo": "Retica legge le tue fatture estere.",
+    "testo": "L’intelligenza artificiale interpreta fatture con lingue, formati e strutture differenti.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 3,
+    "ruolo": "Automazione",
+    "titolo": "Retica estrae e verifica i dati.",
+    "testo": "Fornitori, importi, valute e righe articolo diventano dati pronti per il gestionale.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 4,
+    "ruolo": "Beneficio",
+    "titolo": "Anche le fatture estere. Direttamente nel gestionale.",
+    "testo": "Riduci il lavoro amministrativo e gli errori di inserimento.",
+    "nav": "Richiedi una demo sulle tue fatture estere →",
+    "navtype": "CTA"
+   }
+  ],
+  "grafica": "Mostra fatture estere in lingue diverse, scansione, dati estratti e gestionale. Non rappresentare adempimenti IVA o autofatture."
+ },
+ "P05": {
+  "prodotto": "Inserimento ordini clienti",
+  "target": "Aziende Food",
+  "cards": [
+   {
+    "n": 1,
+    "ruolo": "Problema",
+    "titolo": "Nel food, gli ordini non possono aspettare.",
+    "testo": "Un ordine inserito in ritardo può rallentare la preparazione delle consegne.",
+    "nav": "Scopri come →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 2,
+    "ruolo": "Soluzione",
+    "titolo": "I clienti inviano gli ordini. Retica li legge.",
+    "testo": "Acquisisci automaticamente gli ordini ricevuti via email e PDF.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 3,
+    "ruolo": "Automazione",
+    "titolo": "Dall’ordine cliente al tuo gestionale.",
+    "testo": "Articoli, quantità e destinazioni vengono estratti e preparati per l’integrazione.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 4,
+    "ruolo": "Beneficio",
+    "titolo": "Ordini acquisiti prima. Consegne organizzate meglio.",
+    "testo": "Velocizza l’acquisizione degli ordini della tua azienda alimentare.",
+    "nav": "Richiedi una demo sui tuoi ordini clienti →",
+    "navtype": "CTA"
+   }
+  ],
+  "grafica": "Usa un ordine di prodotti alimentari, quantità, date e destinazioni; evidenzia la disponibilità tempestiva dei dati."
+ },
+ "P06": {
+  "prodotto": "Inserimento DDT, ordini e fatture",
+  "target": "Tutte le Aziende",
+  "cards": [
+   {
+    "n": 1,
+    "ruolo": "Problema",
+    "titolo": "Perché pagare per ricopiare dati che hai già?",
+    "testo": "Ogni giorno la tua azienda dedica risorse a trasferire informazioni dai documenti al gestionale.",
+    "nav": "Scopri come →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 2,
+    "ruolo": "Soluzione",
+    "titolo": "DDT, ordini e fatture. Retica li legge per te.",
+    "testo": "Un’unica piattaforma per automatizzare la lettura dei documenti aziendali.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 3,
+    "ruolo": "Automazione",
+    "titolo": "I tuoi documenti diventano dati.",
+    "testo": "L’intelligenza artificiale estrae, verifica e prepara le informazioni per il gestionale.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 4,
+    "ruolo": "Beneficio",
+    "titolo": "Meno costi operativi. Più tempo per il business.",
+    "testo": "Automatizza i tuoi processi documentali senza sostituire il gestionale.",
+    "nav": "Richiedi una demo sui tuoi documenti →",
+    "navtype": "CTA"
+   }
+  ],
+  "grafica": "Mostra DDT, ordini e fatture (anche estere) che confluiscono in Retica e nel gestionale."
+ },
+ "P07": {
+  "prodotto": "Confronto tra DDT e ordini fornitori",
+  "target": "Tutte le Aziende",
+  "cards": [
+   {
+    "n": 1,
+    "ruolo": "Problema",
+    "titolo": "I DDT corrispondono davvero a ciò che hai ordinato?",
+    "testo": "Quantità differenti e articoli non corrispondenti possono generare costi imprevisti.",
+    "nav": "Scopri come →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 2,
+    "ruolo": "Soluzione",
+    "titolo": "Retica confronta DDT e ordini fornitori.",
+    "testo": "Automatizza la verifica delle informazioni tra i documenti.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 3,
+    "ruolo": "Automazione",
+    "titolo": "Le differenze? Retica le evidenzia.",
+    "testo": "Individua le discrepanze tra articoli e quantità per gestire le anomalie.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 4,
+    "ruolo": "Beneficio",
+    "titolo": "Automatizza i controlli. Concentrati sulle anomalie.",
+    "testo": "Meno verifiche manuali. Maggiore controllo sulle forniture.",
+    "nav": "Richiedi una demo del confronto documentale →",
+    "navtype": "CTA"
+   }
+  ],
+  "grafica": "Mostra ordine fornitore e DDT: 50 pezzi ordinati, 45 nel DDT, differenza da verificare. Una consegna parziale non è necessariamente un errore."
+ },
+ "P08": {
+  "prodotto": "Confronto ordine cliente – listini",
+  "target": "Tutte le Aziende",
+  "cards": [
+   {
+    "n": 1,
+    "ruolo": "Problema",
+    "titolo": "Un prezzo sbagliato può costarti il margine.",
+    "testo": "I prezzi riportati negli ordini clienti non sempre corrispondono ai listini aziendali.",
+    "nav": "Scopri come →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 2,
+    "ruolo": "Soluzione",
+    "titolo": "Retica confronta ordini clienti e listini.",
+    "testo": "Automatizza la verifica dei prezzi rispetto alle condizioni commerciali configurate.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 3,
+    "ruolo": "Automazione",
+    "titolo": "Prezzi differenti? Retica te li segnala.",
+    "testo": "Le differenze vengono evidenziate per consentire al tuo team di verificarle.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 4,
+    "ruolo": "Beneficio",
+    "titolo": "Automatizza i controlli. Proteggi i tuoi margini.",
+    "testo": "Maggiore controllo sui prezzi senza aumentare il lavoro del tuo ufficio commerciale.",
+    "nav": "Richiedi una demo del controllo prezzi →",
+    "navtype": "CTA"
+   }
+  ],
+  "grafica": "Esempio illustrativo: 12,00 € da listino, 10,50 € nell’ordine, 1.000 pezzi: −1.500 € sul valore dell’ordine, non perdita di margine accertata."
+ },
+ "P09": {
+  "prodotto": "Inserimento listini e conversione unità di misura",
+  "target": "Tutte le Aziende",
+  "cards": [
+   {
+    "n": 1,
+    "ruolo": "Problema",
+    "titolo": "Acquisti a colli e vendi a pezzi?",
+    "testo": "Convertire manualmente quantità, prezzi e unità di misura di acquisto può generare errori.",
+    "nav": "Scopri come →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 2,
+    "ruolo": "Soluzione",
+    "titolo": "Retica acquisisce i listini dei tuoi fornitori.",
+    "testo": "Automatizza la lettura e l’estrazione delle informazioni commerciali.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 3,
+    "ruolo": "Automazione",
+    "titolo": "Dalle unità di acquisto a quelle di vendita.",
+    "testo": "Retica converte quantità, prezzi unitari e unità di misura secondo le tue regole.",
+    "nav": "Scorri →",
+    "navtype": "Navigazione"
+   },
+   {
+    "n": 4,
+    "ruolo": "Beneficio",
+    "titolo": "Conversioni automatiche. Dati pronti per il gestionale.",
+    "testo": "Semplifica l’aggiornamento dei listini e riduci il rischio di errori nelle conversioni.",
+    "nav": "Richiedi una demo sui tuoi listini →",
+    "navtype": "CTA"
+   }
+  ],
+  "grafica": "mostra il passaggio da 1 collo (120 € di costo di acquisto) a 12 pezzi (10 € di costo di acquisto per pezzo). Esempio illustrativo, da utilizzare solo se supportato. Non rappresentare 10 € come prezzo di vendita: il prezzo di vendita si determina separatamente."
+ }
+}
