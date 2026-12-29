@@ -548,8 +548,8 @@ async function pagina(nome) {
     p = figma.createPage();
     p.name = figma.root.children.some((x) => x !== p && x.name === nome) ? `${nome} (Retica)` : nome;
     p.setPluginData(TAG, nome);
-    p.setPluginData('versione', VERSIONE);
   }
+  p.setPluginData('versione', VERSIONE); // anche sulle pagine riusate, altrimenti il prossimo avvio rifarebbe tutto
   await p.loadAsync();
   return p;
 }
