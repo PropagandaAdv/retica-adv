@@ -1,5 +1,5 @@
 {
-  "name": "Retica – Inserzioni LinkedIn",
+  "name": "Retica – Importa tutto",
   "id": "retica-inserzioni-linkedin",
   "api": "1.0.0",
   "main": "code.js",
@@ -11,22 +11,5 @@
     "allowedDomains": [
       "none"
     ]
-  },
-  "menu": [
-    {
-      "name": "1. Prova: P01-PS e carosello P01",
-      "command": "pilota"
-    },
-    {
-      "name": "2. Crea tutte le altre inserzioni",
-      "command": "tutto"
-    },
-    {
-      "separator": true
-    },
-    {
-      "name": "Cancella quanto creato dal plugin",
-      "command": "cancella"
-    }
-  ]
+  }
 }

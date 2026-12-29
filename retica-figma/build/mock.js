@@ -50,7 +50,7 @@ const families=['Poppins','Nunito','Comfortaa','Inter'],st=['Regular','Medium','
 global.figma={command:process.argv[3]||'tutto',mixed:MIXED,root,
   listAvailableFontsAsync:async()=>families.flatMap(f=>st.map(s=>({fontName:{family:f,style:s}}))),loadFontAsync:async f=>loaded.add(fk(f)),
   createFrame:()=>add(new N('FRAME')),createText:()=>add(new N('TEXT')),createRectangle:()=>add(new N('RECTANGLE')),createEllipse:()=>add(new N('ELLIPSE')),createComponent:()=>add(new N('COMPONENT')),createSection:()=>add(new N('SECTION')),
-  createPage:()=>{const p=new N('PAGE');root.appendChild(p);return p},setCurrentPageAsync:async p=>{page.current=p},
+  loadAllPagesAsync:async()=>{},createPage:()=>{const p=new N('PAGE');root.appendChild(p);return p},setCurrentPageAsync:async p=>{page.current=p},
   createNodeFromSvg:s=>{if(!/<svg[^>]*xmlns/.test(s))throw Error('svg');const f=add(new N('FRAME'));const n=(s.match(/<(path|circle|rect|line|polyline|polygon)/g)||[]).length;if(!n)throw Error('svg vuoto '+s);for(let i=0;i<n;i++){const v=new N('VECTOR');v.strokes=[{type:'SOLID',color:{r:1,g:1,b:1},opacity:1}];v.constraints={};f.appendChild(v)}return f},
   createImage:()=>({hash:'h'}),base64Decode:s=>Buffer.from(s,'base64'),
   createTextStyle:()=>{const s={id:'S'+styles.length,_pd:{},setPluginData(k,v){this._pd[k]=v},getPluginData(k){return this._pd[k]||''}};styles.push(s);return s},getLocalTextStylesAsync:async()=>styles,

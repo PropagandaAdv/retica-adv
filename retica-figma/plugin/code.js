@@ -3,6 +3,7 @@ const DATA = {"scenes":{"P01-PS_4x5":{"t":"box","tag":"div","cls":"canvas c-4x5"
 // Sorgente del plugin. build.js antepone `const DATA = {...}` e scrive ../plugin/code.js.
 // Il plugin crea soltanto: non cancella e non modifica nulla che non abbia creato lui.
 const TAG = 'retica';
+const VERSIONE = '2'; // cambia quando ciò che è già nel file va rifatto
 const log = [];
 const nota = (s) => { if (!log.includes(s)) log.push(s); };
 
@@ -547,6 +548,7 @@ async function pagina(nome) {
     p = figma.createPage();
     p.name = figma.root.children.some((x) => x !== p && x.name === nome) ? `${nome} (Retica)` : nome;
     p.setPluginData(TAG, nome);
+    p.setPluginData('versione', VERSIONE);
   }
   await p.loadAsync();
   return p;
@@ -665,12 +667,13 @@ async function cancella() {
   }
   for (const s of await figma.getLocalTextStylesAsync()) if (s.getPluginData(TAG)) s.remove();
   for (const c of await figma.variables.getLocalVariableCollectionsAsync()) if (c.getPluginData(TAG)) c.remove();
-  log.unshift(`Pulizia completata: ${tolte} pagine, stili e variabili del plugin rimossi.`);
-  rapporto();
+  nota(`Rimossa la versione precedente: ${tolte} pagine, con stili e variabili del plugin.`);
 }
 
 async function main() {
-  if (figma.command === 'cancella') return cancella();
+  await figma.loadAllPagesAsync();
+  // ciò che ha creato una versione precedente del plugin va rifatto, non riusato
+  if (figma.root.children.some((p) => p.getPluginData(TAG) && p.getPluginData('versione') !== VERSIONE)) await cancella();
   await preparaFont();
   await preparaColori();
   await indicizzaStili();
@@ -680,7 +683,7 @@ async function main() {
   paginaComponenti = await pagina('🧩 Componenti');
   await indicizzaComponenti();
 
-  const scelte = figma.command === 'pilota' ? DATA.inserzioni.filter((i) => i.id === 'P01-PS' || i.id === 'P01-CAR') : DATA.inserzioni;
+  const scelte = DATA.inserzioni;
   let fatte = 0, errori = 0;
   for (const ins of scelte) {
     const page = ins.id.endsWith('CAR') ? pCaroselli : pSingole;
@@ -700,7 +703,7 @@ async function main() {
   await figma.setCurrentPageAsync(paginaComponenti);
   for (const c of paginaComponenti.children) if (c.type === 'COMPONENT' && c.getPluginData(TAG)) await applicaStili(c);
   await indice(pIndice, DATA.inserzioni);
-  await figma.saveVersionHistoryAsync(`Retica: ${figma.command}, ${fatte} inserzioni`);
+  await figma.saveVersionHistoryAsync(`Retica: importazione completa, ${fatte} inserzioni`);
   await figma.setCurrentPageAsync(pIndice);
   log.unshift(`Inserzioni create: ${fatte}. Errori: ${errori}. Variabili colore: ${variabili.size}. Stili di testo: ${stili.size}. Componenti: ${componenti.size}.`);
   nota('Logo e icona Retica sono bitmap provvisorie: sostituirle con l\'SVG originale nella pagina Componenti.');

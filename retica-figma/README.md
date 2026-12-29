@@ -7,18 +7,13 @@ Ricrea nel file Figma del cliente le 27 inserzioni (108 frame) come livelli modi
 1. Sul GitHub del repository, branch `claude/friendly-goodall-h5740i`, scarica `retica-figma/plugin/manifest.json` e `code.js` nella stessa cartella.
 2. Apri il file «Retica» in Figma desktop. Serve il permesso di modifica.
 3. Menu → Plugins → Development → **Import plugin from manifest…** e scegli `manifest.json`.
-4. Plugins → Development → Retica → **1. Prova: P01-PS e carosello P01**.
-5. Controlla la prova (vedi sotto). Solo dopo lancia **2. Crea tutte le altre inserzioni**.
+4. Plugins → Development → **Retica – Importa tutto**. Crea tutte le 27 inserzioni.
 
 Non modificare il file mentre il plugin lavora. Alla fine compare un rapporto: copialo, soprattutto se contiene righe `ERRORE` o `Font mancante`.
 
-Il plugin aggiunge quattro pagine (`00 — Indice`, `01 — Immagini singole`, `02 — Caroselli`, `🧩 Componenti`). Non cancella né modifica ciò che era già nel file, non condivide e non invia nulla. Con un piano Figma Starter il limite di pagine blocca l'esecuzione.
+Il plugin aggiunge quattro pagine (`00 — Indice`, `01 — Immagini singole`, `02 — Caroselli`, `🧩 Componenti`). Ciò che ha creato una versione precedente del plugin viene rimosso e rifatto; il resto del file non viene toccato. Non condivide e non invia nulla. Rilanciato con la stessa versione, aggiunge solo le inserzioni mancanti.
 
-## Controllo della prova
-
-Seleziona i frame di `P01-PS` e `P01-CAR`, Export (PNG 1x è già impostato) e rimanda i file in chat insieme al rapporto. Li confronto con le PNG approvate, correggo il plugin e salvo gli affiancati in `retica-figma/report/`.
-
-Per rifare la prova dopo una correzione lancia prima **Cancella quanto creato dal plugin**: toglie solo pagine, stili e variabili creati da lui. Senza questo passaggio il plugin non ricrea ciò che trova già.
+Per il controllo, esporta le pagine 01 e 02 in PDF e mandale in chat.
 
 ## Stato delle verifiche
 
