@@ -1,7 +1,7 @@
 // Sorgente del plugin. build.js antepone `const DATA = {...}` e scrive ../plugin/code.js.
 // Il plugin crea soltanto: non cancella e non modifica nulla che non abbia creato lui.
 const TAG = 'retica';
-const VERSIONE = '2'; // cambia quando ciò che è già nel file va rifatto
+const VERSIONE = '3'; // cambia quando ciò che è già nel file va rifatto
 const log = [];
 const nota = (s) => { if (!log.includes(s)) log.push(s); };
 
@@ -203,7 +203,8 @@ function testo(n, nome, ctx) {
     t.textAutoResize = 'WIDTH_AND_HEIGHT';
   } else {
     // margine di sicurezza: Figma non deve andare a capo dove il browser non lo fa
-    t.resize(n.w + (n.al === 'CENTER' ? 0 : 3), Math.max(1, n.h));
+    const stretto = n.gw === undefined || n.w - n.gw < 4;
+    t.resize(n.w + (stretto && n.al !== 'CENTER' ? 3 : 0), Math.max(1, n.h));
     t.textAutoResize = 'HEIGHT';
   }
   return t;
@@ -335,7 +336,7 @@ function conTabelle(n) {
       out.push({
         t: 'box', tabella: true, x, y, w: Math.max(...gruppo.map((g) => g.x + g.w)) - x, h: ultimo.y + ultimo.h - y,
         pad: gruppo[0].pad, al: { dir: 'V', gap: stacco, lead: 0, cross: 'MIN', pc: 0 },
-        k: gruppo.map((g, i) => Object.assign({}, g, { x: g.x - x, y: g.y - y, pad: i ? g.pad : undefined })),
+        k: gruppo.map((g) => Object.assign({}, g, { x: g.x - x, y: g.y - y, pad: undefined })),
       });
     } else out.push(...gruppo);
     gruppo = [];

@@ -13,6 +13,13 @@ const walk = (n) => {
   delete n.hd;
 };
 Object.values(scenes).forEach(walk);
+// testo unico dentro un tondo (bollino «!»): nel CSS è centrato con flex, non con text-align
+const tondi = (n) => {
+  const u = n.k && n.k.length === 1 && n.k[0];
+  if (u && u.t === 'text' && n.rad && n.rad[0] >= n.h / 2 - 1 && Math.abs(n.w - n.h) < 1 && u.gw < u.w - 4) u.al = 'CENTER';
+  (n.k || []).forEach(tondi);
+};
+Object.values(scenes).forEach(tondi);
 // testi e contenitori la cui larghezza segue il contenuto: in Figma si adattano al testo
 const adatta = (n) => {
   (n.k || []).forEach(adatta);
