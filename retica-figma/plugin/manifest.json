@@ -1,0 +1,13 @@
+{
+  "name": "Retica – Inserzioni LinkedIn",
+  "id": "retica-inserzioni-linkedin",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": { "allowedDomains": ["none"] },
+  "menu": [
+    { "name": "1. Prova: P01-PS e carosello P01", "command": "pilota" },
+    { "name": "2. Crea tutte le altre inserzioni", "command": "tutto" }
+  ]
+}
