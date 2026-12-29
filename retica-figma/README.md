@@ -18,7 +18,7 @@ Il plugin aggiunge quattro pagine (`00 — Indice`, `01 — Immagini singole`, `
 
 Seleziona i frame di `P01-PS` e `P01-CAR`, Export (PNG 1x è già impostato) e rimanda i file in chat insieme al rapporto. Li confronto con le PNG approvate, correggo il plugin e salvo gli affiancati in `retica-figma/report/`.
 
-Se rilanci la prova dopo una correzione, elimina prima a mano le pagine e le variabili `Retica / Colori` create dal giro precedente: il plugin non ricrea ciò che trova già.
+Per rifare la prova dopo una correzione lancia prima **Cancella quanto creato dal plugin**: toglie solo pagine, stili e variabili creati da lui. Senza questo passaggio il plugin non ricrea ciò che trova già.
 
 ## Stato delle verifiche
 
@@ -27,7 +27,8 @@ Se rilanci la prova dopo una correzione, elimina prima a mano le pagine e le var
 | Gli HTML sorgente riproducono le PNG approvate (108 frame) | Sì, differenza massima 0,6% dei pixel |
 | I dati estratti, ridisegnati nel browser, riproducono le PNG | Sì, differenza massima 1,1% dei pixel |
 | Il plugin arriva in fondo in una simulazione di Figma | 27 inserzioni, 0 errori |
-| Resa in Figma, Auto Layout, font, sfumature | **Da verificare** |
+| Prima prova in Figma (P01-PS e carosello P01, 10 frame) | Eseguita senza errori. Differenza 0,4–3% dei pixel; corretti testi dei documenti rimpiccioliti, titoli rientrati e tondo dell'icona |
+| Resa in Figma dopo le correzioni | **Da verificare** |
 | Modifica di prova sulle headline | **Da verificare** |
 
 ## Report delle inserzioni

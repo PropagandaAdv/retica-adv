@@ -36,7 +36,7 @@ class N{
   setRangeFontSize(i,j,v){if(!(v>=1))throw Error('size');this._each(i,j,r=>r.size=v);this.fontSize=v;}
   setRangeFills(i,j){this._range(i,j)} setRangeLetterSpacing(i,j,v){this._range(i,j);this.letterSpacing=v} setRangeTextCase(i,j,v){this._range(i,j);this.textCase=v}
   getStyledTextSegments(){return this._r.map(r=>({start:r.start,end:r.end,fontName:r.font,fontSize:r.size,lineHeight:this.lineHeight,letterSpacing:this.letterSpacing,textCase:this.textCase}))}
-  async setRangeTextStyleIdAsync(i,j,id){this._range(i,j);if(!styles.find(s=>s.id===id))throw Error('stile')}
+  async setRangeTextStyleIdAsync(i,j,id){for(let p=this.parent;p;p=p.parent)if(p.type==='INSTANCE')throw Error('stile assegnato dentro istanza');this._range(i,j);if(!styles.find(s=>s.id===id))throw Error('stile')}
   // componenti
   addComponentProperty(n){if(this.type!=='COMPONENT')throw Error('prop');this._prop=n+'#'+this.id;return this._prop}
   setProperties(p){for(const [k,v] of Object.entries(p)){const t=this.findOne(n=>n.componentPropertyReferences&&n.componentPropertyReferences.characters===k);if(!t)throw Error('proprietà '+k);t.characters=v;}}

@@ -313,7 +313,8 @@ function componente(n, nome, ctx) {
     if (t.characters === s) return;
     if (k === 0 && flessibile && c.getPluginData('prop')) { ist.setProperties({ [c.getPluginData('prop')]: s }); return; }
     t.characters = s;
-    // ripristina colori e pesi degli intervalli
+    // ripristina colori e pesi degli intervalli (solo testi misti: un override inutile scollega lo stile)
+    if (d.runs.length < 2) return;
     let i = 0;
     for (const r of d.runs) { t.setRangeFontName(i, i + r.t.length, fontDi(r)); t.setRangeFills(i, i + r.t.length, [pieno({ c: r.c, a: r.a })]); i += r.t.length; }
   });
@@ -396,6 +397,7 @@ function riempi(f, n, nome, ctx) {
     f.counterAxisSizingMode = 'FIXED';
     f.resize(Math.max(0.01, n.w), Math.max(0.01, n.h));
     f.itemSpacing = L.gap;
+    f.strokesIncludedInLayout = false;
     f.paddingTop = H ? (L.cross === 'MIN' ? Math.max(0, L.pc) : 0) : L.lead;
     f.paddingLeft = H ? L.lead : (L.cross === 'MIN' ? Math.max(0, L.pc) : 0);
     f.paddingBottom = H && L.cross === 'MAX' ? L.pc : 0;
@@ -404,6 +406,8 @@ function riempi(f, n, nome, ctx) {
     f.primaryAxisAlignItems = 'MIN';
     if (L.between) { f.primaryAxisAlignItems = 'SPACE_BETWEEN'; f.paddingRight = L.lead; }
     const flusso = figli.filter((x) => !x.abs);
+    // figli tutti allineati a sinistra: non vanno centrati, anche se il CSS li stirava a tutta larghezza
+    if (!H && flusso.length && flusso.every((u) => u.x < 1)) f.counterAxisAlignItems = 'MIN';
     if (flusso.length === 1 && H) {
       const u = flusso[0];
       if (L.lead > 0 && Math.abs(n.w - u.x - u.w - u.x) <= 1.5) { f.primaryAxisAlignItems = 'CENTER'; f.paddingLeft = 0; }
@@ -431,7 +435,7 @@ function riempi(f, n, nome, ctx) {
     trasforma(posato, d);
   }
   if (nome === 'Testata' && L && L.dir === 'V') f.primaryAxisSizingMode = 'AUTO';
-  if (n.hug && L) {
+  if (n.hug && L && !n.border) {
     // la larghezza segue il testo (celle evidenziate, intestazioni)
     f.paddingRight = n.hug;
     if (L.dir === 'H') { f.primaryAxisSizingMode = 'AUTO'; f.primaryAxisAlignItems = 'MIN'; f.paddingLeft = L.lead; }
@@ -462,15 +466,16 @@ async function indicizzaStili() {
   for (const s of await figma.getLocalTextStylesAsync()) if (s.getPluginData(TAG)) stili.set(s.getPluginData(TAG), s);
 }
 const mezzo = (v) => Math.round(v * 2) / 2;
+// Su un'istanza ridimensionata Figma riscala anche lo stile assegnato a mano: la scala verrebbe applicata due volte
+const inIstanza = (n) => { for (let p = n.parent; p; p = p.parent) if (p.type === 'INSTANCE') return true; return false; };
 async function applicaStili(frame) {
   for (const t of frame.findAllWithCriteria({ types: ['TEXT'] })) {
+    if (inIstanza(t)) continue;
     const ruolo = t.getPluginData('ruolo') || 'Etichetta';
     for (const seg of t.getStyledTextSegments(['fontName', 'fontSize', 'lineHeight', 'letterSpacing', 'textCase'])) {
-      const documento = ruolo.startsWith('Documento') || ruolo === 'Etichetta';
-      const arr = documento ? Math.round : mezzo;
-      const size = arr(seg.fontSize);
-      const lh = documento ? Math.round(size * 1.3) : mezzo(seg.lineHeight.unit === 'PIXELS' ? seg.lineHeight.value : size * 1.25);
-      const ls = documento ? Math.round(seg.letterSpacing.value * 2) / 2 : Math.round(seg.letterSpacing.value * 10) / 10;
+      const size = mezzo(seg.fontSize);
+      const lh = mezzo(seg.lineHeight.unit === 'PIXELS' ? seg.lineHeight.value : size * 1.25);
+      const ls = Math.round(seg.letterSpacing.value * 10) / 10;
       const chiave = [ruolo, seg.fontName.family, seg.fontName.style, size, lh, ls, seg.textCase].join('|');
       let s = stili.get(chiave);
       if (!s) {
@@ -619,21 +624,21 @@ async function indice(page, inserzioni) {
   f.layoutMode = 'VERTICAL';
   f.itemSpacing = 10;
   f.paddingTop = f.paddingBottom = f.paddingLeft = f.paddingRight = 60;
-  f.resize(1500, 10);
+  f.resize(1700, 10);
   f.primaryAxisSizingMode = 'AUTO';
   f.counterAxisSizingMode = 'FIXED';
   f.fills = [pieno({ c: '#ffffff', a: 1 })];
-  f.appendChild(paragrafo('Retica · Inserzioni LinkedIn (27)', 40, 1380, true));
+  f.appendChild(paragrafo('Retica · Inserzioni LinkedIn (27)', 40, 1580, true));
   for (const ins of inserzioni) {
     const riga = figma.createFrame();
     riga.name = `Riga ${ins.id}`;
     riga.layoutMode = 'HORIZONTAL';
     riga.itemSpacing = 20;
-    riga.resize(1380, 30);
+    riga.resize(1580, 30);
     riga.primaryAxisSizingMode = 'FIXED';
     riga.counterAxisSizingMode = 'AUTO';
     riga.fills = [];
-    for (const [s, w, b] of [[ins.id, 120, true], [ins.prodotto, 520, false], [ins.target, 280, false], [ins.statoBreve, 400, ins.verifica]]) riga.appendChild(paragrafo(s, 18, w, b));
+    for (const [s, w, b] of [[ins.id, 120, true], [ins.prodotto, 520, false], [ins.target, 280, false], [ins.statoBreve, 600, ins.verifica]]) riga.appendChild(paragrafo(s, 18, w, b));
     f.appendChild(riga);
   }
   page.appendChild(f);
@@ -644,7 +649,28 @@ function rapporto() {
   figma.showUI(`<body style="font:12px sans-serif;margin:12px"><b>Rapporto</b><textarea style="width:100%;height:320px;margin-top:8px">${testo_}</textarea></body>`, { width: 520, height: 400 });
 }
 
+// toglie solo ciò che porta il marchio del plugin, per poter rifare la prova
+async function cancella() {
+  await figma.loadAllPagesAsync();
+  const nostre = figma.root.children.filter((p) => p.getPluginData(TAG));
+  const altra = figma.root.children.find((p) => !p.getPluginData(TAG));
+  if (altra) await figma.setCurrentPageAsync(altra);
+  // prima le inserzioni e l'indice, per ultimi i componenti
+  nostre.sort((a, b) => Number(a.name.includes('Componenti')) - Number(b.name.includes('Componenti')));
+  let tolte = 0;
+  for (const p of nostre) {
+    for (const c of [...p.children]) if (c.getPluginData(TAG)) c.remove();
+    if (!p.children.length && figma.root.children.length > 1 && p !== figma.currentPage) { p.remove(); tolte++; }
+    else nota(`Pagina «${p.name}» lasciata: contiene elementi non creati dal plugin`);
+  }
+  for (const s of await figma.getLocalTextStylesAsync()) if (s.getPluginData(TAG)) s.remove();
+  for (const c of await figma.variables.getLocalVariableCollectionsAsync()) if (c.getPluginData(TAG)) c.remove();
+  log.unshift(`Pulizia completata: ${tolte} pagine, stili e variabili del plugin rimossi.`);
+  rapporto();
+}
+
 async function main() {
+  if (figma.command === 'cancella') return cancella();
   await preparaFont();
   await preparaColori();
   await indicizzaStili();
